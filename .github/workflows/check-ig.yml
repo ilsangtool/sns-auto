@@ -7,4 +7,5 @@ jobs:
       - env:
           T: ${{ secrets.IG_ACCESS_TOKEN }}
           ID: ${{ secrets.IG_USER_ID }}
-        run: curl -s "https://graph.facebook.com/v25.0/$ID/media?fields=timestamp,media_type,caption&limit=3&access_token=$T" | jq -c '[.data[]? | {timestamp, media_type, cap: (.caption // "" | .[0:25])}], .error.message'
+        run: |
+          curl -s "https://graph.facebook.com/v25.0/$ID/media?fields=timestamp,media_type,caption&limit=3&access_token=$T" | jq -c '[.data[]? | {timestamp, media_type, cap: (.caption // "" | .[0:25])}], .error.message'
