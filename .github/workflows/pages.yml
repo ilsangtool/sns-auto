@@ -3,7 +3,7 @@ name: 이미지 배포 (Pages)
 on:
   push:
     branches: [main]
-    paths: ['images/**']
+    paths: ['images/**', 'links/**']
   workflow_dispatch:
   workflow_call:
 

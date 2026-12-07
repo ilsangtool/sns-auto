@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>일상툴 · Day & Sound</title>
+<meta name="description" content="생활·가게 운영에 바로 쓰는 무료 웹도구와 날씨·계절 플레이리스트">
+<meta property="og:title" content="일상툴 · Day & Sound">
+<meta property="og:description" content="무료 웹도구와 날씨·계절 플레이리스트를 한곳에서">
+<meta property="og:image" content="https://ilsangtool.github.io/sns-auto/links/profile.png">
+<link rel="icon" href="profile.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root { --c: #6d1f2c; --bg: #faf7f1; --ink: #2a2324; --sub: #6b605c; --line: #e2d8cc; --serif: "Noto Serif KR", serif; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "Pretendard", system-ui, sans-serif; background: var(--bg); color: var(--ink); word-break: keep-all; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 520px; margin: 0 auto; padding: 40px 20px 56px; }
+  header { text-align: center; }
+  header img { width: 88px; height: 88px; border-radius: 50%; display: block; margin: 0 auto 14px; }
+  h1 { font-family: var(--serif); font-size: 24px; font-weight: 700; letter-spacing: -.01em; }
+  header p { color: var(--sub); font-size: 15px; margin-top: 6px; line-height: 1.5; }
+  section { margin-top: 32px; }
+  h2 { font-size: 13px; font-weight: 700; color: var(--c); letter-spacing: .04em; padding-bottom: 10px; border-bottom: 2px solid var(--ink); display: flex; justify-content: space-between; align-items: baseline; }
+  h2 small { font-weight: 500; color: var(--sub); letter-spacing: 0; }
+  a.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 2px; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+  a.row:active { background: #f1ebe2; }
+  a.row b { font-size: 16px; font-weight: 600; }
+  a.row span { display: block; font-size: 13px; color: var(--sub); margin-top: 3px; }
+  a.row i { font-style: normal; color: var(--c); font-size: 18px; flex: none; }
+  .hero { display: block; margin-top: 14px; border-radius: 14px; overflow: hidden; background: #2a2324; color: #fff; text-decoration: none; position: relative; }
+  .hero img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; opacity: .92; }
+  .hero div { position: absolute; left: 0; right: 0; bottom: 0; padding: 16px; background: linear-gradient(transparent, rgba(0,0,0,.7)); }
+  .hero b { font-size: 16px; display: block; }
+  .hero span { font-size: 13px; opacity: .85; }
+  .btn { display: block; text-align: center; margin-top: 12px; padding: 14px; border-radius: 12px; background: var(--c); color: #fff; font-weight: 700; text-decoration: none; font-size: 15px; }
+  .btn.line { background: none; color: var(--c); border: 1.5px solid var(--c); }
+  footer { text-align: center; color: var(--sub); font-size: 12px; margin-top: 40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="profile.png" alt="일상툴 · Day & Sound">
+    <h1>일상툴 · Day &amp; Sound</h1>
+    <p>생활·가게 운영에 바로 쓰는 무료 웹도구<br>그리고 날씨에 어울리는 플레이리스트</p>
+  </header>
+
+  <section>
+    <h2>🎧 DAY &amp; SOUND <small>최신 플레이리스트</small></h2>
+    <a class="hero" id="latest" href="https://www.youtube.com/@Mellow_rm" target="_blank" rel="noopener" hidden>
+      <img alt=""><div><b></b><span>유튜브에서 전곡 듣기 →</span></div>
+    </a>
+    <a class="btn" href="https://www.youtube.com/@Mellow_rm" target="_blank" rel="noopener">유튜브 채널 바로가기</a>
+  </section>
+
+  <section>
+    <h2>🧰 일상툴 무료 도구 <small>회원가입 없음</small></h2>
+    <div id="tools"></div>
+    <a class="btn line" href="https://ilsangtool.github.io/tools/" target="_blank" rel="noopener">전체 도구 보기</a>
+  </section>
+
+  <footer>© 일상툴 · Day &amp; Sound</footer>
+</div>
+<script>
+  // 도구 목록은 apps.json, 최신 플레이리스트는 게시 기록(posts.json)에서 자동으로 읽음
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  fetch('../apps.json').then((r) => r.json()).then((apps) => {
+    document.getElementById('tools').innerHTML = apps.filter((a) => a.active !== false).map((a) =>
+      `<a class="row" href="${esc(a.url)}" target="_blank" rel="noopener"><div><b>${esc(a.name)}</b><span>${esc(a.category || '')}</span></div><i>→</i></a>`).join('');
+  }).catch(() => {});
+  fetch('../posts.json').then((r) => r.json()).then((posts) => {
+    const v = posts.filter((p) => p.youtube_id && p.result).pop();
+    if (!v) return;
+    const el = document.getElementById('latest');
+    el.href = `https://youtu.be/${v.youtube_id}`;
+    el.querySelector('img').src = `https://i.ytimg.com/vi/${v.youtube_id}/hqdefault.jpg`;
+    el.querySelector('b').textContent = v.card?.headline || 'Day & Sound';
+    el.hidden = false;
+  }).catch(() => {});
+</script>
+</body>
+</html>

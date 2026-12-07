@@ -1,16 +1,17 @@
 name: Day & Sound 새 영상 홍보
 
-# 6시간마다 유튜브 Day & Sound 채널에 새로 '공개'된 영상이 있는지 확인
-# → 있으면 게시글·카드 이미지를 만들어 같은 인스타·스레드 계정 게시 대기열에 추가 (게시는 'SNS 자동 게시'가 담당)
+# 1시간마다 유튜브 Day & Sound 채널에 새로 '공개'된 영상이 있는지 확인
+# → 있으면 게시글·카드 이미지를 만들고 배포한 뒤 바로 'SNS 자동 게시'를 실행해 인스타·스레드에 올림
 on:
   schedule:
-    - cron: '41 */6 * * *'
+    - cron: '41 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: repo-write
@@ -57,3 +58,13 @@ jobs:
     needs: sync
     if: needs.sync.outputs.new == 'true'
     uses: ./.github/workflows/pages.yml
+
+  publish:
+    needs: [sync, pages]
+    if: needs.sync.outputs.new == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - name: 바로 게시 실행
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --repo "$GITHUB_REPOSITORY" -f dry_run=false

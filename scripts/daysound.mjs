@@ -71,12 +71,19 @@ const tagLine = lines.find((s) => s.startsWith('#')) || '';
 const tags = [...new Set(tagLine.split(/\s+/).filter((t) => /^#[0-9A-Za-z가-힣]+$/.test(t)))].slice(0, 7);
 if (!tags.some((t) => /dayandsound/i.test(t))) tags.push('#DayAndSound');
 
-// ───────── 4. 게시 시각: 다음 20:00(한국시간), 30분 이상 여유 ─────────
-const [hh, mm] = (DS.time || '20:00').split(':').map(Number);
-const taken = new Set(posts.map((p) => p.scheduled_at));
-let t = new Date(Date.now() + KST); t.setUTCHours(hh, mm, 0, 0);
-let at = () => `${t.toISOString().slice(0, 10)}T${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}:00+09:00`;
-while (Date.parse(at()) < Date.now() + 30 * 60e3 || taken.has(at())) t = new Date(t.getTime() + DAY);
+// ───────── 4. 게시 시각 ─────────
+// time: "now" → 영상이 공개되면 바로 게시 / "20:00" 같은 시각 → 다음 그 시각에 게시
+let at;
+if ((DS.time || 'now') === 'now') {
+  const n = new Date(Date.now() + KST);
+  at = () => `${n.toISOString().slice(0, 16)}:00+09:00`;
+} else {
+  const [hh, mm] = DS.time.split(':').map(Number);
+  const taken = new Set(posts.map((p) => p.scheduled_at));
+  let t = new Date(Date.now() + KST); t.setUTCHours(hh, mm, 0, 0);
+  at = () => `${t.toISOString().slice(0, 10)}T${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}:00+09:00`;
+  while (Date.parse(at()) < Date.now() + 30 * 60e3 || taken.has(at())) t = new Date(t.getTime() + DAY);
+}
 
 // ───────── 5. 글 만들기 ─────────
 const id = `${at().slice(0, 10)}-daysound-${v.id}`;
