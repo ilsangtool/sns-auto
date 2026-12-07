@@ -95,12 +95,6 @@
         "status": "published",
         "id": "18102625757442969",
         "published_at": "2026-12-07T08:01:32.211Z"
-      },
-      "instagram": {
-        "status": "unknown",
-        "attempts": 1,
-        "last_error": "[400] Media ID is not available",
-        "note": "게시됐을 수 있어 재시도하지 않음. 계정에서 직접 확인"
       }
     }
   },
