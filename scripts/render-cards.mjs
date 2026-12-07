@@ -11,6 +11,7 @@ const TEMPLATES = {
   A: await fs.readFile('templates/card-a.html', 'utf8'),
   B: await fs.readFile('templates/card-b.html', 'utf8'),
   DS: await fs.readFile('templates/card-ds.html', 'utf8'),   // Day & Sound 플레이리스트
+  X: await fs.readFile('templates/card-x.html', 'utf8'),     // 일상툴 고급 카드 (레이아웃 L1~L6 × 도구별 색)
 };
 const OUT = 'images';
 
@@ -35,6 +36,13 @@ for (const p of todo) {
     .replaceAll('{{bg}}', esc(c.bg || ''))
     .replaceAll('{{bg2}}', esc(c.bg2 || c.bg || ''))
     .replaceAll('{{mood}}', esc(c.mood || ''))
+    .replaceAll('{{layout}}', esc(c.layout || 'L1'))
+    .replaceAll('{{xserif}}', c.serif ? 'serif' : '')
+    .replaceAll('{{xbg}}', esc(c.colors?.bg || '#0f3d33'))
+    .replaceAll('{{xink}}', esc(c.colors?.ink || '#ffffff'))
+    .replaceAll('{{xacc}}', esc(c.colors?.acc || '#ffd23f'))
+    .replaceAll('{{fig}}', esc(c.fig || ''))
+    .replaceAll('{{figl}}', esc(c.figl || ''))
     .replaceAll('{{headline}}', esc(c.headline))
     .replaceAll('{{sub}}', esc(c.sub))
     .replaceAll('{{points}}', (c.points || []).map((t, i) => `<li><em>0${i + 1}</em><span>${esc(t)}</span></li>`).join(''));
@@ -45,6 +53,7 @@ for (const p of todo) {
   // 제목이 넘치면 글자 크기를 줄여 맞춤
   await page.evaluate(() => {
     const main = document.querySelector('.main'), h1 = document.querySelector('h1');
+    if (!main || !h1) return;   // 자동 축소가 필요 없는 레이아웃
     let size = parseFloat(getComputedStyle(h1).fontSize);
     while (main.scrollHeight > main.clientHeight && size > 60) { size -= 4; h1.style.fontSize = size + 'px'; }
   });

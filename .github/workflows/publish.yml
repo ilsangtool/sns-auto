@@ -9,6 +9,10 @@ on:
         description: '미리보기만 (실제 게시 안 함)'
         type: boolean
         default: true
+      max:
+        description: '이번에 올릴 최대 개수 (평소 1)'
+        type: string
+        default: '1'
 
 permissions:
   contents: write
@@ -40,6 +44,8 @@ jobs:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
           IMAGE_BASE_URL: ${{ vars.IMAGE_BASE_URL }}
+          MAX_PER_RUN: ${{ inputs.max || '1' }}
+          POST_GAP_SEC: '40'
 
       - name: 게시 결과 기록
         if: always()

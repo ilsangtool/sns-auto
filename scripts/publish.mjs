@@ -88,12 +88,19 @@ function withLink(text, link, platform) {
   return [...out].length <= 500 ? out : text;
 }
 
+
+// 인스타 해시태그 한도(게시물당 5개, 2025.12~): 6번째부터는 지움
+function limitTags(text, max = 5) {
+  let n = 0;
+  return text.replace(/(^|\s)#[^\s#]+/g, (m) => (++n <= max ? m : '')).replace(/[ \t]+$/gm, '').trimEnd();
+}
+
 // ───────── 인스타그램 ─────────
 async function publishInstagram(post, st) {
   if (!IG.token) throw new Error('IG_ACCESS_TOKEN 없음');
   if (post.video) {
     // 릴스: 영상 처리에 시간이 걸려 최대 5분 대기
-    const caption = withLink(post.instagram_caption || post.threads_text, post.link, 'instagram');
+    const caption = limitTags(withLink(post.instagram_caption || post.threads_text, post.link, 'instagram'));
     const { id: containerId } = await call('POST', `${IG.base}/${IG.user}/media`, {
       media_type: 'REELS', video_url: imageUrl(post.video), caption, share_to_feed: 'true', thumb_offset: '1500', access_token: IG.token,
     });
@@ -104,7 +111,7 @@ async function publishInstagram(post, st) {
   const images = post.images || [];
   if (images.length === 0) throw new Error('인스타그램은 이미지가 1장 이상 필요합니다');
   if (images.some((n) => !/\.jpe?g$/i.test(n))) throw new Error('인스타그램 API는 JPEG 이미지만 받습니다');
-  const caption = withLink(post.instagram_caption || post.threads_text, post.link, 'instagram');
+  const caption = limitTags(withLink(post.instagram_caption || post.threads_text, post.link, 'instagram'));
   const t = IG.token;
   const mediaUrl = `${IG.base}/${IG.user}/media`;
 
@@ -150,6 +157,7 @@ async function publishThreads(post, st) {
     }
     params = { media_type: 'CAROUSEL', children: children.join(','), text };
   }
+  if (post.threads_topic) params.topic_tag = String(post.threads_topic).replace(/^#/, '').slice(0, 50);   // 스레드 주제 태그(게시물당 1개)
   const { id: containerId } = await call('POST', url, { ...params, access_token: t });
   await waitReady(TH.base, t, containerId, 'status', post.video ? 60 : 20);
   st.sent = true;
@@ -217,7 +225,9 @@ async function saveAndPush(message) {
 }
 
 let failed = false;
-for (const post of due) {
+const GAP = Number(env.POST_GAP_SEC || 0) * 1000;   // 여러 개를 한 번에 올릴 때 글 사이 간격
+for (const [k, post] of due.entries()) {
+  if (k > 0 && GAP && !DRY_RUN) await sleep(GAP);
   post.result ??= {};
   if (!DRY_RUN && !(await imagesReady(post))) {
     console.log(`⏳ ${post.id} 이미지가 아직 배포되지 않아 다음 실행으로 미룸`);

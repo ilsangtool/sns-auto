@@ -52,6 +52,7 @@
     </div>
   </div>
 <script>
+(() => {
   document.getElementById('bd').style.backgroundImage = 'url("{{bg}}")';
   // 재생 시간 표시: "2 Hours"·"2시간" → 2:00:00, "25 Min"·"25분" → 25:00 (영상 길이는 제목에 적힌 실제 값)
   const raw = document.getElementById('t1').textContent;
@@ -61,6 +62,7 @@
     return H ? `${H}:${String(M).padStart(2, '0')}:${String(S).padStart(2, '0')}` : `${M}:${String(S).padStart(2, '0')}`; };
   if (tot) { document.getElementById('t1').textContent = fmt(tot); document.getElementById('t0').textContent = fmt(tot * .34); }
   else { document.getElementById('t1').textContent = ''; }
+})();
 </script>
 </body>
 </html>

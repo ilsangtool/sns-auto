@@ -4,6 +4,7 @@
 // - 한 번 실행에 1개만, 같은 영상은 한 번만 (youtube_id로 중복 방지)
 
 import fs from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
 
 const env = process.env;
 const config = JSON.parse(await fs.readFile('config.json', 'utf8'));
@@ -41,7 +42,9 @@ const fresh = videos
   .filter((v) => !done.has(v.id) && Date.parse(v.published) > since && Date.now() - Date.parse(v.published) < (DS.max_age_days || 30) * DAY)
   .sort((a, b) => Date.parse(a.published) - Date.parse(b.published));
 // 처음 연결할 때는 가장 최근 영상 1개만, 이후엔 새 영상을 올라온 순서대로 하나씩
-const pick = done.size === 0 ? fresh.slice(-1) : fresh.slice(0, 1);
+let pick = done.size === 0 ? fresh.slice(-1) : fresh.slice(0, 1);
+// BACKFILL=true: 아직 안 올린 공개 영상 중 가장 최근 것 1개 (지난 영상 수동 게시용)
+if (env.BACKFILL === 'true') pick = videos.filter((x) => !done.has(x.id)).sort((a, b) => Date.parse(b.published) - Date.parse(a.published)).slice(0, 1);
 if (!pick.length) { console.log('새로 홍보할 영상 없음'); await out('new', 'false'); process.exit(0); }
 const v = pick[0];
 
@@ -70,6 +73,34 @@ const mood = (para.join(' ').replace(EMOJI, '').replace(/\s+/g, ' ').trim().matc
 const tagLine = lines.find((s) => s.startsWith('#')) || '';
 const tags = [...new Set(tagLine.split(/\s+/).filter((t) => /^#[0-9A-Za-z가-힣]+$/.test(t)))].slice(0, 7);
 if (!tags.some((t) => /dayandsound/i.test(t))) tags.push('#DayAndSound');
+
+
+// ───────── 곡 미리듣기: Music 저장소가 보관한 음원에서 약 15초를 잘라 릴스로 ─────────
+// Music 저장소는 업로드할 때 음원(audio.m4a)을 릴리스에 보관한다. 보관본이 없으면 이미지 글로 올린다.
+async function previewAudio(videoId, outFile) {
+  const token = env.MUSIC_TOKEN || env.GH_PAT;
+  if (!token) return null;
+  const gh = (u, accept = 'application/vnd.github+json') => fetch(`https://api.github.com${u}`, { headers: { Authorization: `Bearer ${token}`, Accept: accept } });
+  const hist = await gh('/repos/ilsangtool/music/contents/state/history.json', 'application/vnd.github.raw');
+  if (!hist.ok) { console.log(`(음원: Music 기록을 읽지 못함 ${hist.status} — 토큰에 music 저장소 읽기 권한 필요)`); return null; }
+  const rec = (await hist.json()).find((r) => r.video_id === videoId && r.release);
+  if (!rec) { console.log('(음원: 이 영상은 보관된 음원이 없음 → 이미지 글)'); return null; }
+  const rel = await (await gh(`/repos/ilsangtool/music/releases/tags/${rec.release}`)).json();
+  const asset = (rel.assets || []).find((a) => a.name === 'audio.m4a');
+  if (!asset) return null;
+  const res = await gh(`/repos/ilsangtool/music/releases/assets/${asset.id}`, 'application/octet-stream');
+  if (!res.ok) return null;
+  await fs.mkdir('work', { recursive: true });
+  const full = 'work/full-audio.m4a';
+  await fs.writeFile(full, Buffer.from(await res.arrayBuffer()));
+  const total = Math.round(Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', full]).toString()) || 0);
+  const clip = 15, start = total > 180 ? 60 : Math.max(0, Math.floor(total / 4));   // 도입부를 지나 곡이 자리 잡은 지점
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String(start), '-t', String(clip), '-i', full,
+    '-af', `afade=t=in:d=1,afade=t=out:st=${clip - 2}:d=2`, '-c:a', 'aac', '-b:a', '160k', outFile]);
+  await fs.rm(full, { force: true });
+  console.log(`🎵 음원 미리듣기: ${start}초부터 ${clip}초`);
+  return { clip, start, total };
+}
 
 // ───────── 4. 게시 시각 ─────────
 // time: "now" → 영상이 공개되면 바로 게시 / "20:00" 같은 시각 → 다음 그 시각에 게시
@@ -107,6 +138,9 @@ const post = {
     bg: `https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`, bg2: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,
   },
 };
+const audioFile = `work/${id}.m4a`;
+const info = await previewAudio(v.id, audioFile).catch((e) => { console.log(`(음원 처리 실패: ${e.message} → 이미지 글)`); return null; });
+if (info) { post.video = `${id}.mp4`; post.audio = audioFile; post.audio_info = info; }
 if (config.auto_approve === false) post.paused = true;
 
 if (env.DRY_RUN === 'true') { console.log(JSON.stringify(post, null, 2)); process.exit(0); }

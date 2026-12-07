@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: '41 * * * *'
   workflow_dispatch:
+    inputs:
+      backfill:
+        description: '아직 안 올린 지난 공개 영상 1개 올리기'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -29,9 +34,13 @@ jobs:
         with:
           node-version: 22
 
-      - name: 새 공개 영상 찾기
+      - name: 새 공개 영상 찾기 (+ 곡 15초 잘라 두기)
         id: find
         run: node scripts/daysound.mjs
+        env:
+          BACKFILL: ${{ inputs.backfill && 'true' || 'false' }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          MUSIC_TOKEN: ${{ secrets.MUSIC_TOKEN }}
 
       - name: 카드 도구 설치
         if: steps.find.outputs.new == 'true'
@@ -43,6 +52,10 @@ jobs:
       - name: 카드 이미지 생성
         if: steps.find.outputs.new == 'true'
         run: node scripts/render-cards.mjs
+
+      - name: 곡이 흐르는 릴스 생성 (음원이 있을 때)
+        if: steps.find.outputs.new == 'true'
+        run: node scripts/render-ds-reel.mjs
 
       - name: 저장
         if: steps.find.outputs.new == 'true'

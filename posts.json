@@ -1,68 +1,5 @@
 [
   {
-    "id": "2026-12-09-refund-policy-2",
-    "week": "2026-12-07",
-    "scheduled_at": "2026-12-09T19:00:00+09:00",
-    "app": "환불·교환 규정 고지문 생성기",
-    "type": "팁·정보형",
-    "platforms": [
-      "threads"
-    ],
-    "threads_text": "온라인으로 파는 사장님, \"단순 변심 환불 불가\" 이 문구 아직 걸어두셨나요?\n\n통신판매는 소비자가 받은 날부터 7일 안에 청약철회를 할 수 있어서, 무조건 불가라고 써두면 오히려 분쟁 때 불리해질 수 있어요.\n\n예외로 둘 수 있는 경우(사용·훼손, 맞춤 제작 등)를 구체적으로 적는 게 핵심이에요.\n\n기준 잡기 어려우면 환불·교환 규정 고지문 생성기로 초안부터 만들어 보세요.",
-    "link": "https://ilsangtool.github.io/tools/refund-policy/",
-    "images": []
-  },
-  {
-    "id": "2026-12-11-noshow-policy-3",
-    "week": "2026-12-07",
-    "scheduled_at": "2026-12-11T12:30:00+09:00",
-    "app": "예약·노쇼 규정 문구 생성기",
-    "type": "사용법형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "예약제 가게 사장님들, 노쇼 규정 만드는 데 1분이면 충분해요.\n\n① 업종 고르기\n② 예약금·취소 기한 정하기\n③ 매장 안내문이랑 예약 안내 문자까지 한 번에 받기\n\n소비자분쟁해결기준을 반영해서 손님한테 보여줘도 무리 없는 문구로 나와요. 회원가입도 없어요 🙂",
-    "link": "https://ilsangtool.github.io/tools/noshow-policy/",
-    "images": [],
-    "instagram_caption": "노쇼 규정, 아직 말로만 안내하세요?\n\n✔ 업종만 고르면 규정 문구 완성\n✔ 예약 안내 문자까지 같이 작성\n✔ 소비자분쟁해결기준 반영\n\n👉 프로필 링크에서 무료로 써보세요\n\n#노쇼 #예약제 #노쇼방지 #미용실 #오마카세 #자영업자 #일상툴",
-    "reel": {
-      "hook": "노쇼 한 번에 하루 장사 끝?",
-      "steps": [
-        {
-          "title": "업종 고르기",
-          "desc": "식당·미용실 등 예약제 업종 선택"
-        },
-        {
-          "title": "기준 정하기",
-          "desc": "예약금과 취소 가능 기한 입력"
-        },
-        {
-          "title": "문구 받기",
-          "desc": "매장 안내문과 예약 문자까지 완성"
-        }
-      ],
-      "outro": "예약·노쇼 규정 문구 생성기",
-      "app": "예약·노쇼 규정 문구 생성기",
-      "cat": "매장 운영",
-      "badge": "무료 · 회원가입 없음"
-    },
-    "video": "2026-12-11-noshow-policy-3.mp4"
-  },
-  {
-    "id": "2026-12-12-closed-notice-4",
-    "week": "2026-12-07",
-    "scheduled_at": "2026-12-12T10:00:00+09:00",
-    "app": "휴무·임시휴업 안내문 만들기",
-    "type": "개발 비하인드형",
-    "platforms": [
-      "threads"
-    ],
-    "threads_text": "휴무 안내문 만들기를 만든 이유는 단순해요.\n\n동네 가게 문에 붙은 안내문을 보면 손글씨, 급하게 뽑은 한 줄짜리 출력물이 많더라고요. 공사, 개인 사정, 명절… 바뀔 때마다 새로 만드는 게 은근히 일이에요.\n\n그래서 문에 붙일 A4랑 SNS에 올릴 정사각 이미지를 한 번에 나오게 했어요.\n회원가입은 일부러 뺐어요. 급할 때 쓰는 도구라서요.",
-    "link": "https://ilsangtool.github.io/tools/closed-notice/",
-    "images": []
-  },
-  {
     "id": "2026-12-13-weekly-pay-5",
     "week": "2026-12-07",
     "scheduled_at": "2026-12-07T19:50:00+09:00",
@@ -104,490 +41,6 @@
     }
   },
   {
-    "id": "2026-12-14-refund-policy-1",
-    "week": "2026-12-14",
-    "scheduled_at": "2026-12-14T12:30:00+09:00",
-    "app": "환불·교환 규정 고지문 생성기",
-    "type": "공감형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "\"택 뗐는데 교환 돼요?\" 이런 문의 올 때마다 말이 길어지죠.\n\n규정이 없으면 손님마다 다르게 답하게 되고, 그게 결국 분쟁이 돼요.\n\n교환·환불 기준을 미리 정해서 상세페이지랑 매장에 걸어두면 같은 질문에 같은 답을 할 수 있어요. 전자상거래법 기준을 반영한 고지문, 무료로 만들 수 있어요.",
-    "link": "https://ilsangtool.github.io/tools/refund-policy/",
-    "images": [
-      "2026-12-14-refund-policy-1.jpg"
-    ],
-    "instagram_caption": "교환·환불 문의, 매번 다르게 답하고 계신가요?\n\n✔ 전자상거래법 기준 반영\n✔ 인쇄용·쇼핑몰용 HTML 코드 제공\n✔ 회원가입 없이 무료\n\n👉 프로필 링크에서 무료로 써보세요\n\n#스마트스토어 #쇼핑몰운영 #교환환불 #환불규정 #온라인셀러 #자영업자 #일상툴",
-    "card": {
-      "headline": "환불 기준, 손님마다 달라지나요?",
-      "sub": "한 번 정해두면 같은 답을 할 수 있어요",
-      "points": [
-        "전자상거래법 반영",
-        "인쇄용·HTML 제공",
-        "회원가입 없이 무료"
-      ],
-      "app": "환불·교환 규정 고지문 생성기",
-      "cat": "매장·쇼핑몰 운영",
-      "design": "B"
-    }
-  },
-  {
-    "id": "2026-12-16-noshow-policy-2",
-    "week": "2026-12-14",
-    "scheduled_at": "2026-12-16T19:00:00+09:00",
-    "app": "예약·노쇼 규정 문구 생성기",
-    "type": "팁·정보형",
-    "platforms": [
-      "threads"
-    ],
-    "threads_text": "연말 단체 예약 받을 때 꼭 정해둘 것 3가지예요.\n\n1. 예약금을 받는지, 얼마인지\n2. 며칠 전까지 취소하면 돌려주는지\n3. 인원이 줄었을 때 어떻게 하는지\n\n이걸 예약 받을 때 문자로 먼저 보내두면 나중에 얼굴 붉힐 일이 줄어요 🙂\n문구가 고민되면 노쇼 규정 문구 생성기로 예약 안내 문자까지 한 번에 만들어 보세요.",
-    "link": "https://ilsangtool.github.io/tools/noshow-policy/",
-    "images": []
-  },
-  {
-    "id": "2026-12-18-closed-notice-3",
-    "week": "2026-12-14",
-    "scheduled_at": "2026-12-18T12:30:00+09:00",
-    "app": "휴무·임시휴업 안내문 만들기",
-    "type": "사용법형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "연말연시 휴무 안내문, 이렇게 만들면 1분이에요.\n\n① 휴무 사유 고르기 (연휴·공사·개인 사정 등)\n② 날짜랑 다시 여는 날 입력\n③ 문에 붙일 A4, SNS용 정사각 이미지 저장\n\n디자인 고민 없이 바로 뽑아서 붙이면 돼요.",
-    "link": "https://ilsangtool.github.io/tools/closed-notice/",
-    "images": [],
-    "instagram_caption": "연말 휴무 안내, 아직 손글씨로 쓰세요?\n\n✔ 문에 붙일 A4 인쇄용\n✔ SNS에 올릴 정사각 이미지\n✔ 회원가입 없이 무료\n\n👉 프로필 링크에서 무료로 써보세요\n\n#휴무안내 #임시휴업 #연말휴무 #가게공지 #소상공인 #사장님 #일상툴",
-    "reel": {
-      "hook": "연말 휴무 안내문 아직이세요?",
-      "steps": [
-        {
-          "title": "사유 고르기",
-          "desc": "연휴·공사·개인 사정 중 선택"
-        },
-        {
-          "title": "날짜 넣기",
-          "desc": "쉬는 날과 다시 여는 날 입력"
-        },
-        {
-          "title": "저장하기",
-          "desc": "A4 인쇄용과 SNS 이미지 한 번에"
-        }
-      ],
-      "outro": "휴무·임시휴업 안내문 만들기",
-      "app": "휴무·임시휴업 안내문 만들기",
-      "cat": "매장 운영",
-      "badge": "무료 · 회원가입 없음"
-    },
-    "video": "2026-12-18-closed-notice-3.mp4"
-  },
-  {
-    "id": "2026-12-19-weekly-pay-4",
-    "week": "2026-12-14",
-    "scheduled_at": "2026-12-19T10:00:00+09:00",
-    "app": "알바 주휴수당·월급 계산기",
-    "type": "개발 비하인드형",
-    "platforms": [
-      "threads"
-    ],
-    "threads_text": "주휴수당 계산기를 만들면서 제일 신경 쓴 건 \"숫자를 고치지 않아도 되게\" 하는 거였어요.\n\n최저임금은 해마다 바뀌는데, 계산기 숫자가 작년 그대로면 오히려 틀린 답을 주게 되니까요. 그래서 최저임금을 자동으로 반영하게 만들었어요.\n\n알바생도, 사장님도 같은 숫자를 보고 이야기할 수 있으면 좋겠다는 마음이었어요.",
-    "link": "https://ilsangtool.github.io/tools/weekly-pay/",
-    "images": []
-  },
-  {
-    "id": "2026-12-20-dutch-pay-5",
-    "week": "2026-12-14",
-    "scheduled_at": "2026-12-20T19:00:00+09:00",
-    "app": "더치페이·모임 정산 계산기",
-    "type": "공감형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "송년회 총무 맡으면 끝나고가 더 힘들죠.\n\n1차는 내가 냈고, 2차는 다른 사람이 냈고, 중간에 간 사람도 있고… 누가 누구한테 얼마 보내야 하는지 계산하다 밤 새요 😅\n\n결제한 사람이랑 참석자만 넣으면 송금 횟수 최소로 정리해 주고, 카톡에 바로 붙일 문구까지 만들어 줘요.",
-    "link": "https://ilsangtool.github.io/tools/dutch-pay/",
-    "images": [
-      "2026-12-20-dutch-pay-5.jpg"
-    ],
-    "instagram_caption": "송년회 정산, 총무만 고생하지 마세요\n\n✔ 1차·2차 결제자가 달라도 OK\n✔ 송금 횟수 최소로 정리\n✔ 카톡 공유 문구까지\n\n👉 프로필 링크에서 무료로 써보세요\n\n#송년회 #모임정산 #더치페이 #총무 #회식 #정산계산기 #일상툴",
-    "card": {
-      "headline": "송년회 정산, 총무만 고생인가요?",
-      "sub": "누가 누구에게 얼마, 한 번에 정리",
-      "points": [
-        "송금 횟수 최소화",
-        "1·2차 결제자 따로",
-        "카톡 공유 문구"
-      ],
-      "app": "더치페이·모임 정산 계산기",
-      "cat": "생활 계산",
-      "design": "A"
-    }
-  },
-  {
-    "id": "2026-12-21-noshow-policy-1",
-    "week": "2026-12-21",
-    "scheduled_at": "2026-12-21T12:30:00+09:00",
-    "app": "예약·노쇼 규정 문구 생성기",
-    "type": "공감형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "크리스마스 예약 꽉 찼는데 당일에 연락 없이 안 오는 테이블.\n\n재료는 이미 준비했고, 대기 손님은 돌려보냈고… 사장님 입장에선 그날 장사가 흔들려요.\n\n예약금이랑 취소 기한을 미리 정해서 안내해 두면 노쇼를 줄이는 데 도움이 돼요. 규정 문구랑 예약 안내 문자, 무료로 만들 수 있어요.",
-    "link": "https://ilsangtool.github.io/tools/noshow-policy/",
-    "images": [
-      "2026-12-21-noshow-policy-1.jpg"
-    ],
-    "instagram_caption": "크리스마스 예약, 노쇼 대비는 하셨나요?\n\n✔ 예약금·취소 기한 규정 문구\n✔ 예약 안내 문자까지 작성\n✔ 소비자분쟁해결기준 반영\n\n👉 프로필 링크에서 무료로 써보세요\n\n#노쇼 #크리스마스예약 #예약금 #식당운영 #미용실 #자영업자 #일상툴",
-    "card": {
-      "headline": "크리스마스 노쇼, 대비하셨나요?",
-      "sub": "예약금과 취소 기한부터 정해 두세요",
-      "points": [
-        "규정 문구 자동 작성",
-        "예약 안내 문자까지",
-        "분쟁해결기준 반영"
-      ],
-      "app": "예약·노쇼 규정 문구 생성기",
-      "cat": "매장 운영",
-      "design": "B"
-    }
-  },
-  {
-    "id": "2026-12-23-closed-notice-2",
-    "week": "2026-12-21",
-    "scheduled_at": "2026-12-23T19:00:00+09:00",
-    "app": "휴무·임시휴업 안내문 만들기",
-    "type": "팁·정보형",
-    "platforms": [
-      "threads"
-    ],
-    "threads_text": "연말연시 휴무 안내, 이것만 들어가면 충분해요.\n\n• 쉬는 기간 (요일까지 같이)\n• 다시 여는 날과 시간\n• 급한 연락처나 예약 방법\n\n\"개인 사정으로 쉽니다\"만 붙어 있으면 손님은 언제 다시 와야 할지 몰라요. 다시 여는 날을 크게 쓰는 게 핵심이에요 🙂\n\nA4랑 SNS용 이미지로 한 번에 만들 수 있는 도구도 있어요.",
-    "link": "https://ilsangtool.github.io/tools/closed-notice/",
-    "images": []
-  },
-  {
-    "id": "2026-12-25-weekly-pay-3",
-    "week": "2026-12-21",
-    "scheduled_at": "2026-12-25T12:30:00+09:00",
-    "app": "알바 주휴수당·월급 계산기",
-    "type": "사용법형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "알바비 계산, 이렇게 3단계면 끝나요.\n\n① 시급과 하루 근무 시간 입력\n② 일주일에 며칠 일하는지 선택\n③ 주휴수당 포함 월급, 3.3%·4대보험 실수령액 확인\n\n주 15시간 이상 일하면 주휴수당이 붙는지도 같이 확인할 수 있어요.",
-    "link": "https://ilsangtool.github.io/tools/weekly-pay/",
-    "images": [],
-    "instagram_caption": "알바비 계산, 1분이면 끝나요\n\n✔ 주휴수당 포함 월급 계산\n✔ 3.3%·4대보험 실수령액 비교\n✔ 최저임금 자동 반영\n\n👉 프로필 링크에서 무료로 써보세요\n\n#알바 #주휴수당 #급여계산 #아르바이트 #실수령액 #사장님 #일상툴",
-    "reel": {
-      "hook": "주휴수당, 나도 받을 수 있을까?",
-      "steps": [
-        {
-          "title": "시급·시간 입력",
-          "desc": "시급과 하루 근무 시간 넣기"
-        },
-        {
-          "title": "근무일 선택",
-          "desc": "일주일에 며칠 일하는지 고르기"
-        },
-        {
-          "title": "실수령액 확인",
-          "desc": "주휴수당·세금 뺀 금액까지"
-        }
-      ],
-      "outro": "알바 주휴수당·월급 계산기",
-      "app": "알바 주휴수당·월급 계산기",
-      "cat": "급여 계산",
-      "badge": "무료 · 회원가입 없음"
-    },
-    "video": "2026-12-25-weekly-pay-3.mp4"
-  },
-  {
-    "id": "2026-12-26-dutch-pay-4",
-    "week": "2026-12-21",
-    "scheduled_at": "2026-12-26T10:00:00+09:00",
-    "app": "더치페이·모임 정산 계산기",
-    "type": "개발 비하인드형",
-    "platforms": [
-      "threads"
-    ],
-    "threads_text": "정산 계산기를 만들 때 제일 고민한 건 \"송금 횟수\"였어요.\n\n5명이 모이면 단순하게 계산해도 송금이 여러 번 오가요. 그런데 금액을 잘 맞춰 보면 몇 번만 보내도 똑같이 정리되거든요.\n\n그래서 누가 누구에게 보내면 가장 적게 오가는지 계산해서 보여주게 만들었어요. 총무가 덜 귀찮아지는 게 목표였어요.",
-    "link": "https://ilsangtool.github.io/tools/dutch-pay/",
-    "images": []
-  },
-  {
-    "id": "2026-12-27-date-calc-5",
-    "week": "2026-12-21",
-    "scheduled_at": "2026-12-27T19:00:00+09:00",
-    "app": "D-day·전역일·만나이 계산기",
-    "type": "공감형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "\"우리 오늘 며칠째야?\" 물어보면 바로 대답 나오세요? 😅\n\n100일, 1000일, 전역일까지 매번 달력 넘기면서 세기 은근 귀찮죠.\n\n날짜 하나 넣으면 다가오는 기념일을 한 번에 보여주는 계산기가 있어요. 군별 전역일이랑 만 나이도 같이 계산돼요.",
-    "link": "https://ilsangtool.github.io/tools/date-calc/",
-    "images": [
-      "2026-12-27-date-calc-5.jpg"
-    ],
-    "instagram_caption": "우리 기념일, 매번 손으로 세고 있나요?\n\n✔ 100일·1000일 기념일 한 번에\n✔ 군별 전역일 계산\n✔ 만 나이까지 바로\n\n👉 프로필 링크에서 무료로 써보세요\n\n#디데이 #기념일계산 #전역일 #곰신 #커플 #만나이 #일상툴",
-    "card": {
-      "headline": "우리 오늘 며칠째인지 아세요?",
-      "sub": "날짜 하나로 기념일을 한눈에",
-      "points": [
-        "기념일 한 번에 보기",
-        "군별 전역일 계산",
-        "만 나이 바로 확인"
-      ],
-      "app": "D-day·전역일·만나이 계산기",
-      "cat": "생활 계산",
-      "design": "A"
-    }
-  },
-  {
-    "id": "2026-12-28-closed-notice-1",
-    "week": "2026-12-28",
-    "scheduled_at": "2026-12-28T12:30:00+09:00",
-    "app": "휴무·임시휴업 안내문 만들기",
-    "type": "공감형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "신정에 쉬기로 했는데 안내문을 아직 못 붙였다면.\n\n손님이 헛걸음하면 다음에 다시 오기 망설여지더라고요.\n\n쉬는 날, 다시 여는 날만 넣으면 문에 붙일 A4랑 SNS에 올릴 이미지가 같이 나와요. 지금 만들어서 오늘 붙여두세요 🙂",
-    "link": "https://ilsangtool.github.io/tools/closed-notice/",
-    "images": [
-      "2026-12-28-closed-notice-1.jpg"
-    ],
-    "instagram_caption": "신정 휴무 안내, 아직 안 붙이셨다면\n\n✔ 문에 붙일 A4 인쇄용\n✔ SNS 공지용 정사각 이미지\n✔ 회원가입 없이 무료\n\n👉 프로필 링크에서 무료로 써보세요\n\n#신정휴무 #휴무안내 #새해휴무 #가게공지 #자영업자 #소상공인 #일상툴",
-    "card": {
-      "headline": "신정 휴무, 손님은 알고 있을까요?",
-      "sub": "쉬는 날과 다시 여는 날만 넣으세요",
-      "points": [
-        "A4 인쇄용 안내문",
-        "SNS용 정사각 이미지",
-        "회원가입 없이 무료"
-      ],
-      "app": "휴무·임시휴업 안내문 만들기",
-      "cat": "매장 운영",
-      "design": "B"
-    }
-  },
-  {
-    "id": "2026-12-30-weekly-pay-2",
-    "week": "2026-12-28",
-    "scheduled_at": "2026-12-30T19:00:00+09:00",
-    "app": "알바 주휴수당·월급 계산기",
-    "type": "팁·정보형",
-    "platforms": [
-      "threads"
-    ],
-    "threads_text": "1월이 되면 알바 급여 계산을 한 번 다시 확인해 보세요.\n\n최저임금은 해마다 1월 1일에 바뀌어요. 작년 시급 그대로 계산하고 있으면 사장님도 알바생도 모르게 틀릴 수 있어요.\n\n주휴수당도 시급 기준으로 붙으니까 같이 달라져요.\n최저임금이 자동으로 반영되는 계산기로 이번 달 급여 한 번 맞춰 보세요.",
-    "link": "https://ilsangtool.github.io/tools/weekly-pay/",
-    "images": []
-  },
-  {
-    "id": "2027-01-01-dutch-pay-3",
-    "week": "2026-12-28",
-    "scheduled_at": "2027-01-01T12:30:00+09:00",
-    "app": "더치페이·모임 정산 계산기",
-    "type": "사용법형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "모임 정산, 이렇게 하면 깔끔해요.\n\n① 참석한 사람 이름 넣기\n② 누가 얼마 결제했는지 입력 (1차·2차 따로)\n③ 누가 누구에게 보낼지 확인하고 카톡에 공유\n\n송금 횟수가 가장 적게 나오게 정리해 줘서 총무가 편해요.",
-    "link": "https://ilsangtool.github.io/tools/dutch-pay/",
-    "images": [],
-    "instagram_caption": "송년회 끝, 정산은 1분 만에\n\n✔ 1차·2차 결제자 따로 입력\n✔ 송금 횟수 최소로 정리\n✔ 카톡 공유 문구 자동 작성\n\n👉 프로필 링크에서 무료로 써보세요\n\n#모임정산 #더치페이 #송년회 #신년회 #총무 #N빵 #일상툴",
-    "reel": {
-      "hook": "송년회 정산, 아직 안 끝났죠?",
-      "steps": [
-        {
-          "title": "참석자 입력",
-          "desc": "함께한 사람 이름 넣기"
-        },
-        {
-          "title": "결제 내역 입력",
-          "desc": "1차·2차 누가 얼마 냈는지"
-        },
-        {
-          "title": "카톡 공유",
-          "desc": "누가 누구에게 보낼지 정리 끝"
-        }
-      ],
-      "outro": "더치페이·모임 정산 계산기",
-      "app": "더치페이·모임 정산 계산기",
-      "cat": "생활 계산",
-      "badge": "무료 · 회원가입 없음"
-    },
-    "video": "2027-01-01-dutch-pay-3.mp4"
-  },
-  {
-    "id": "2027-01-02-date-calc-4",
-    "week": "2026-12-28",
-    "scheduled_at": "2027-01-02T10:00:00+09:00",
-    "app": "D-day·전역일·만나이 계산기",
-    "type": "개발 비하인드형",
-    "platforms": [
-      "threads"
-    ],
-    "threads_text": "D-day 계산기를 만들면서 의외로 헷갈렸던 게 \"며칠째\"를 세는 방법이었어요.\n\n사귄 날을 1일로 세는지, 0일로 세는지에 따라 100일이 하루씩 달라지거든요. 전역일도 군마다 복무 기간이 달라서 따로 계산해야 하고요.\n\n그래서 자주 묻는 계산을 한 화면에 모아서, 날짜 하나만 넣으면 되게 만들었어요.",
-    "link": "https://ilsangtool.github.io/tools/date-calc/",
-    "images": []
-  },
-  {
-    "id": "2027-01-03-image-resize-5",
-    "week": "2026-12-28",
-    "scheduled_at": "2027-01-03T19:00:00+09:00",
-    "app": "사진 용량 줄이기·HEIC 변환",
-    "type": "공감형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "서류 내려는데 \"파일 용량이 너무 큽니다\" 뜨면 진짜 막막하죠.\n\n아이폰으로 찍은 사진은 HEIC라서 아예 안 열리는 곳도 있고요.\n\n사진 용량 줄이기랑 HEIC 변환을 브라우저에서 바로 할 수 있어요. 사진을 서버에 올리지 않아서 신분증 같은 사진도 안심하고 쓸 수 있어요.",
-    "link": "https://ilsangtool.github.io/tools/image-resize/",
-    "images": [
-      "2027-01-03-image-resize-5.jpg"
-    ],
-    "instagram_caption": "\"용량 초과\" 때문에 서류 제출 막혔다면\n\n✔ 사진 용량 줄이기·HEIC 변환\n✔ 서버에 올리지 않고 내 기기에서 처리\n✔ 여러 장 한 번에\n\n👉 프로필 링크에서 무료로 써보세요\n\n#사진용량줄이기 #HEIC변환 #아이폰사진 #서류제출 #무료툴 #일상툴",
-    "card": {
-      "headline": "용량 초과, 또 업로드 실패?",
-      "sub": "사진 줄이기와 HEIC 변환을 한 번에",
-      "points": [
-        "서버에 올리지 않음",
-        "여러 장 한 번에",
-        "HEIC → JPG 변환"
-      ],
-      "app": "사진 용량 줄이기·HEIC 변환",
-      "cat": "사진 도구",
-      "design": "A"
-    }
-  },
-  {
-    "id": "2027-01-04-weekly-pay-1",
-    "week": "2027-01-04",
-    "scheduled_at": "2027-01-04T12:30:00+09:00",
-    "app": "알바 주휴수당·월급 계산기",
-    "type": "공감형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "새해 첫 알바비, 시급이 바뀐 만큼 들어왔는지 확인해 보셨어요?\n\n최저임금이 바뀌는 1월은 계산이 꼬이기 쉬운 달이에요. 특히 주휴수당까지 붙으면 머릿속으로 계산하기 어렵고요.\n\n일한 시간만 넣으면 올해 기준으로 월급이랑 실수령액을 계산해 줘요.",
-    "link": "https://ilsangtool.github.io/tools/weekly-pay/",
-    "images": [
-      "2027-01-04-weekly-pay-1.jpg"
-    ],
-    "instagram_caption": "새해 첫 월급, 올해 시급으로 계산됐을까?\n\n✔ 최저임금 자동 반영\n✔ 주휴수당 포함 월급 계산\n✔ 3.3%·4대보험 실수령액\n\n👉 프로필 링크에서 무료로 써보세요\n\n#최저임금 #주휴수당 #알바 #새해 #급여계산 #아르바이트 #일상툴",
-    "card": {
-      "headline": "새해 첫 알바비, 계산 맞나요?",
-      "sub": "올해 최저임금으로 다시 계산해 보세요",
-      "points": [
-        "최저임금 자동 반영",
-        "주휴수당 포함 계산",
-        "실수령액까지 확인"
-      ],
-      "app": "알바 주휴수당·월급 계산기",
-      "cat": "급여 계산",
-      "design": "B"
-    }
-  },
-  {
-    "id": "2027-01-06-dutch-pay-2",
-    "week": "2027-01-04",
-    "scheduled_at": "2027-01-06T19:00:00+09:00",
-    "app": "더치페이·모임 정산 계산기",
-    "type": "팁·정보형",
-    "platforms": [
-      "threads"
-    ],
-    "threads_text": "모임 총무 하면서 알게 된 정산 덜 싸우는 법이에요.\n\n• 결제한 사람이 영수증 사진을 바로 단톡에 올리기\n• 중간에 간 사람은 몇 차까지 있었는지 같이 적기\n• 정산은 그날 밤 안에 공유하기\n\n다음 날 넘어가면 기억이 다 달라져요 😅\n결제자랑 참석자만 넣으면 송금 정리해 주는 계산기도 있어요.",
-    "link": "https://ilsangtool.github.io/tools/dutch-pay/",
-    "images": []
-  },
-  {
-    "id": "2027-01-08-date-calc-3",
-    "week": "2027-01-04",
-    "scheduled_at": "2027-01-08T12:30:00+09:00",
-    "app": "D-day·전역일·만나이 계산기",
-    "type": "사용법형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "기념일 계산, 이렇게 쓰면 돼요.\n\n① 시작한 날짜 넣기 (사귄 날, 입대일 등)\n② 기념일·전역일·만 나이 중 보고 싶은 것 고르기\n③ 다가오는 날짜를 한 번에 확인\n\n달력 넘기면서 세지 않아도 돼요 🙂",
-    "link": "https://ilsangtool.github.io/tools/date-calc/",
-    "images": [],
-    "instagram_caption": "기념일·전역일, 이제 손으로 세지 마세요\n\n✔ 100일·1000일 한 번에 보기\n✔ 군별 전역일 계산\n✔ 만 나이 바로 확인\n\n👉 프로필 링크에서 무료로 써보세요\n\n#디데이계산기 #기념일 #전역일계산기 #곰신 #만나이계산 #커플 #일상툴",
-    "reel": {
-      "hook": "전역까지 며칠 남았는지 아세요?",
-      "steps": [
-        {
-          "title": "날짜 입력",
-          "desc": "사귄 날이나 입대일 넣기"
-        },
-        {
-          "title": "항목 고르기",
-          "desc": "기념일·전역일·만 나이 선택"
-        },
-        {
-          "title": "한눈에 확인",
-          "desc": "다가오는 날짜를 바로 보기"
-        }
-      ],
-      "outro": "D-day·전역일·만나이 계산기",
-      "app": "D-day·전역일·만나이 계산기",
-      "cat": "생활 계산",
-      "badge": "무료 · 회원가입 없음"
-    },
-    "video": "2027-01-08-date-calc-3.mp4"
-  },
-  {
-    "id": "2027-01-09-image-resize-4",
-    "week": "2027-01-04",
-    "scheduled_at": "2027-01-09T10:00:00+09:00",
-    "app": "사진 용량 줄이기·HEIC 변환",
-    "type": "개발 비하인드형",
-    "platforms": [
-      "threads"
-    ],
-    "threads_text": "사진 용량 줄이기 도구를 만들 때 정한 원칙이 하나 있어요.\n\n\"사진을 서버로 보내지 않는다.\"\n\n서류 제출용 사진에는 신분증, 증명서 같은 민감한 게 많잖아요. 그래서 모든 처리가 내 휴대폰이나 PC 브라우저 안에서만 끝나게 만들었어요.\n\n편한 것도 중요하지만, 안심하고 쓸 수 있는 게 먼저라고 생각했어요.",
-    "link": "https://ilsangtool.github.io/tools/image-resize/",
-    "images": []
-  },
-  {
-    "id": "2027-01-10-id-photo-5",
-    "week": "2027-01-04",
-    "scheduled_at": "2027-01-10T19:00:00+09:00",
-    "app": "증명사진 규격 자르기",
-    "type": "공감형",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "여권 사진 찍으러 사진관 가기 번거로우셨죠.\n\n집에서 찍은 사진을 여권·비자 규격에 맞게 자르고, 한 장에 여러 장 인화할 수 있게 4×6 인화용 판까지 만들어 주는 도구가 있어요.\n\n회원가입 없이 무료로 써 보세요 🙂",
-    "link": "https://ilsangtool.github.io/tools/id-photo/",
-    "images": [
-      "2027-01-10-id-photo-5.jpg"
-    ],
-    "instagram_caption": "증명사진, 사진관 안 가고 준비하기\n\n✔ 여권·비자 규격으로 자르기\n✔ 4×6 인화용 판 만들기\n✔ 회원가입 없이 무료\n\n👉 프로필 링크에서 무료로 써보세요\n\n#여권사진 #증명사진 #비자사진 #이력서사진 #셀프증명사진 #무료툴 #일상툴",
-    "card": {
-      "headline": "여권 사진, 집에서 준비해 볼까요?",
-      "sub": "규격 자르기부터 인화용 판까지",
-      "points": [
-        "여권·비자 규격",
-        "4×6 인화용 판",
-        "회원가입 없이 무료"
-      ],
-      "app": "증명사진 규격 자르기",
-      "cat": "사진 도구",
-      "design": "A"
-    }
-  },
-  {
     "id": "2026-12-07-daysound-JKjdUP-ha6I",
     "scheduled_at": "2026-12-07T19:50:00+09:00",
     "app": "Day & Sound",
@@ -625,6 +78,766 @@
         "id": "18122129482807978",
         "published_at": "2026-12-07T10:52:22.028Z"
       }
+    }
+  },
+  {
+    "id": "2026-12-07-pdf-to-hwp-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "PDF 변환·나누기·합치기·편집",
+    "tool": "pdf-to-hwp",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "받은 PDF를 고쳐야 하는데 한글 파일이 없을 때, 제일 난감하죠.\n\nPDF를 한글(HWPX)·워드·엑셀·이미지·파워포인트로 바꿔 주는 도구예요. 표와 합친 칸을 살려 주고, 스캔한 PDF는 글자를 인식해요.\n\n나누기·합치기, 회전, 도장·서명 넣기도 되고 파일은 서버에 올라가지 않아요.",
+    "threads_topic": "업무꿀팁",
+    "instagram_caption": "PDF를 한글 파일로, 표 그대로 📄\n\n✔ 한글(HWPX)·워드·엑셀·PPT·이미지로 변환\n✔ 스캔 PDF도 글자 인식\n✔ 나누기·합치기·회전·도장·서명 편집\n✔ 서버 업로드 없이 내 기기에서\n\n👉 프로필 링크에서 무료로 써보세요\n\n#PDF변환 #한글변환 #업무꿀팁 #직장인꿀팁 #무료프로그램",
+    "link": "https://ilsangtool.github.io/tools/pdf-to-hwp/",
+    "images": [
+      "2026-12-07-pdf-to-hwp-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L5",
+      "invert": false,
+      "serif": true,
+      "colors": {
+        "bg": "#1c2a3a",
+        "ink": "#f2efe8",
+        "acc": "#c9a96e"
+      },
+      "fig": "HWPX",
+      "figl": "PDF를 한글 문서로",
+      "headline": "PDF를 한글 파일로, 표 그대로",
+      "sub": "합친 칸까지 살려서 바꿔 드려요",
+      "points": [
+        "한글·워드·엑셀 변환",
+        "스캔 PDF 글자 인식",
+        "나누기·합치기·서명"
+      ],
+      "app": "PDF 변환·나누기·합치기·편집",
+      "cat": "문서 도구"
+    }
+  },
+  {
+    "id": "2026-12-07-image-resize-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "사진 용량 줄이기·HEIC 변환",
+    "tool": "image-resize",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "서류 올리는데 \"파일 용량이 너무 큽니다\" 뜨면 막막하죠.\n\n사진 여러 장을 원하는 용량(KB) 이하로 한 번에 줄이고, 아이폰 HEIC 사진은 JPG로 바꿔 주는 도구예요.\n\n사진은 서버에 올라가지 않고 내 기기에서만 처리돼요.",
+    "threads_topic": "아이폰",
+    "instagram_caption": "용량 초과, 이제 그만 📷\n\n✔ 여러 장을 목표 용량(KB) 이하로\n✔ 아이폰 HEIC → JPG 변환\n✔ 서버 업로드 없이 내 기기에서\n\n👉 프로필 링크에서 무료로 써보세요\n\n#사진용량줄이기 #HEIC변환 #아이폰꿀팁 #생활꿀팁 #무료툴",
+    "link": "https://ilsangtool.github.io/tools/image-resize/",
+    "images": [
+      "2026-12-07-image-resize-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L1",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#e9ecef",
+        "ink": "#1f2933",
+        "acc": "#3a6ea5"
+      },
+      "fig": "KB",
+      "figl": "원하는 용량 이하로",
+      "headline": "용량 초과, 이제 그만",
+      "sub": "여러 장을 원하는 용량 이하로 한 번에",
+      "points": [
+        "목표 용량(KB) 지정",
+        "HEIC → JPG",
+        "서버 업로드 없음"
+      ],
+      "app": "사진 용량 줄이기·HEIC 변환",
+      "cat": "사진 도구"
+    }
+  },
+  {
+    "id": "2026-12-07-id-photo-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "증명사진 규격 자르기",
+    "tool": "id-photo",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "여권·반명함·비자 사진, 규격 맞추는 게 제일 번거롭죠.\n\n찍어 둔 사진을 규격에 맞게 자르고, 편의점에서 뽑을 수 있는 4×6 인화용 판까지 만들어 주는 도구예요.",
+    "threads_topic": "증명사진",
+    "instagram_caption": "증명사진, 규격 걱정 없이 🪪\n\n✔ 여권·반명함·비자 규격 자르기\n✔ 편의점에서 뽑는 4×6 인화용 판\n✔ 회원가입 없이 무료\n\n👉 프로필 링크에서 무료로 써보세요\n\n#증명사진 #여권사진 #셀프증명사진 #반명함사진 #생활꿀팁",
+    "link": "https://ilsangtool.github.io/tools/id-photo/",
+    "images": [
+      "2026-12-07-id-photo-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L3",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#eef2f0",
+        "ink": "#22302b",
+        "acc": "#8c6a3f"
+      },
+      "fig": "4×6",
+      "figl": "인화용 판까지",
+      "headline": "증명사진, 규격 걱정 없이",
+      "sub": "자르고 인화용 판까지 한 번에 만들어요",
+      "points": [
+        "여권 규격",
+        "반명함 규격",
+        "비자 규격"
+      ],
+      "app": "증명사진 규격 자르기",
+      "cat": "사진 도구"
+    }
+  },
+  {
+    "id": "2026-12-07-account-book-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "장부·회계 프로그램",
+    "tool": "account-book",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "장부는 써야 하는데 복식부기는 어렵고, 프로그램은 비싸고.\n\n매출·비용만 입력하면 분개가 자동으로 되는 장부·회계 프로그램이에요. 원장·손익계산서·재무상태표, 부가세 집계, 거래처 잔액, 급여대장까지 한 곳에서 볼 수 있어요.\n\n통장 내역은 붙여넣기만 하면 돼요.",
+    "threads_topic": "자영업",
+    "instagram_caption": "매출과 비용만 적으면 장부가 됩니다 📒\n\n✔ 복식부기 분개 자동\n✔ 원장·손익계산서·재무상태표\n✔ 부가세 집계·거래처 잔액·급여대장\n✔ 통장 내역 붙여넣기\n\n👉 프로필 링크에서 무료로 써보세요\n\n#자영업자 #소상공인 #장부정리 #개인사업자 #경리업무",
+    "link": "https://ilsangtool.github.io/tools/account-book/",
+    "images": [
+      "2026-12-07-account-book-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L4",
+      "invert": false,
+      "serif": true,
+      "colors": {
+        "bg": "#26302b",
+        "ink": "#eae6dc",
+        "acc": "#b8c4a0"
+      },
+      "fig": "복식부기",
+      "figl": "분개는 자동으로",
+      "headline": "매출과 비용만 적으면 장부가 됩니다",
+      "sub": "복식부기 분개는 자동으로",
+      "points": [
+        "원장·손익계산서·재무상태표",
+        "부가세 집계·거래처 잔액",
+        "급여대장·통장 내역 붙여넣기"
+      ],
+      "app": "장부·회계 프로그램",
+      "cat": "회계·세무"
+    }
+  },
+  {
+    "id": "2026-12-07-tax-calc-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "세무 계산기·신고 일정",
+    "tool": "tax-calc",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "부가세, 종합소득세, 원천세… 사업하면 세금 이름부터 헷갈리죠.\n\n부가세(일반·간이), 종합소득세(경비율), 3.3%·8.8% 원천세, 법인세, 4대보험 사업주 부담까지 계산해 주는 도구예요.\n\n장부 의무 판정과 휴일까지 반영한 신고 달력도 같이 볼 수 있어요.",
+    "threads_topic": "세금",
+    "instagram_caption": "사장님 세금, 한 화면에서 🧾\n\n✔ 부가세(일반·간이)·종합소득세(경비율)\n✔ 3.3%·8.8% 원천세, 법인세\n✔ 4대보험 사업주 부담\n✔ 휴일 반영 신고 달력\n\n👉 프로필 링크에서 무료로 써보세요\n\n#종합소득세 #부가세신고 #개인사업자 #프리랜서 #세금꿀팁",
+    "link": "https://ilsangtool.github.io/tools/tax-calc/",
+    "images": [
+      "2026-12-07-tax-calc-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L2",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#0e2a47",
+        "ink": "#f3f3f0",
+        "acc": "#e0b34c"
+      },
+      "fig": "3.3%",
+      "figl": "원천세까지 계산",
+      "headline": "사장님 세금, 한 화면에서",
+      "sub": "부가세부터 종합소득세, 원천세, 4대보험까지 계산하고 신고 일정도 휴일 반영해 보여 드려요",
+      "points": [
+        "부가세(일반·간이)",
+        "종합소득세(경비율)",
+        "장부 의무 판정"
+      ],
+      "app": "세무 계산기·신고 일정",
+      "cat": "회계·세무"
+    }
+  },
+  {
+    "id": "2026-12-07-gift-tax-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "증여세 계산기",
+    "tool": "gift-tax",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "자녀나 배우자에게 돈을 보태 주기 전에, 증여세가 얼마인지 먼저 알아 두면 좋아요.\n\n배우자 6억·자녀 5천만 원 공제, 10년 합산, 혼인·출산 1억 원 공제, 손자녀 할증까지 반영해 내야 할 증여세를 계산해 주는 도구예요.",
+    "threads_topic": "증여세",
+    "instagram_caption": "증여 전에 세금부터 계산해 보세요 🎁\n\n✔ 배우자 6억·자녀 5천만 원 공제\n✔ 혼인·출산 1억 원 공제\n✔ 10년 합산·손자녀 할증 반영\n\n👉 프로필 링크에서 무료로 써보세요\n\n#증여세 #절세 #재테크 #세금꿀팁 #결혼준비",
+    "link": "https://ilsangtool.github.io/tools/gift-tax/",
+    "images": [
+      "2026-12-07-gift-tax-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L5",
+      "invert": false,
+      "serif": true,
+      "colors": {
+        "bg": "#4a1f2d",
+        "ink": "#f5ece6",
+        "acc": "#e3b7a0"
+      },
+      "fig": "1억",
+      "figl": "혼인·출산 공제",
+      "headline": "증여 전에 세금부터 계산해 보세요",
+      "sub": "공제와 10년 합산까지 반영해요",
+      "points": [
+        "배우자 6억 공제",
+        "자녀 5천만 원 공제",
+        "손자녀 할증"
+      ],
+      "app": "증여세 계산기",
+      "cat": "세금 계산"
+    }
+  },
+  {
+    "id": "2026-12-07-inherit-tax-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "상속세 계산기",
+    "tool": "inherit-tax",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "상속세는 막상 닥치면 무엇부터 봐야 할지 막막해요.\n\n일괄공제 5억 원, 배우자 상속공제, 금융재산·동거주택 공제, 사전 증여 합산까지 반영해 상속세를 계산해 주는 도구예요.\n\n미리 한 번 계산해 보는 것만으로도 준비가 달라져요.",
+    "threads_topic": "상속세",
+    "instagram_caption": "상속세, 미리 알아 두면 덜 막막해요\n\n✔ 일괄공제 5억 원·배우자 상속공제\n✔ 금융재산·동거주택 공제\n✔ 사전 증여 합산 반영\n\n👉 프로필 링크에서 무료로 써보세요\n\n#상속세 #절세 #재테크 #세금꿀팁 #상속",
+    "link": "https://ilsangtool.github.io/tools/inherit-tax/",
+    "images": [
+      "2026-12-07-inherit-tax-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L6",
+      "invert": false,
+      "serif": true,
+      "colors": {
+        "bg": "#2b2b2b",
+        "ink": "#ecebe7",
+        "acc": "#a89f91"
+      },
+      "fig": "5억",
+      "figl": "일괄공제",
+      "headline": "상속세, 미리 알아 두면 덜 막막해요",
+      "sub": "공제 항목을 하나씩 반영해 계산해요",
+      "points": [
+        "배우자 상속공제",
+        "금융재산·동거주택 공제",
+        "사전 증여 합산"
+      ],
+      "app": "상속세 계산기",
+      "cat": "세금 계산"
+    }
+  },
+  {
+    "id": "2026-12-07-transfer-tax-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "양도소득세 계산기",
+    "tool": "transfer-tax",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "집을 팔 때 남는 돈은 양도세를 빼고 봐야 해요.\n\n1세대 1주택 비과세와 12억 원 초과 과세, 장기보유특별공제, 단기 세율, 2026년 5월 부활한 다주택 중과까지 반영해 양도소득세를 계산해 주는 도구예요.",
+    "threads_topic": "양도세",
+    "instagram_caption": "집 팔기 전, 양도세부터 🏠\n\n✔ 1세대 1주택 비과세·12억 원 초과 과세\n✔ 장기보유특별공제·단기 세율\n✔ 2026년 5월 부활한 다주택 중과 반영\n\n👉 프로필 링크에서 무료로 써보세요\n\n#양도세 #부동산 #절세 #내집마련 #부동산공부",
+    "link": "https://ilsangtool.github.io/tools/transfer-tax/",
+    "images": [
+      "2026-12-07-transfer-tax-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L1",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#f3f4f6",
+        "ink": "#14213d",
+        "acc": "#b23a48"
+      },
+      "fig": "12억",
+      "figl": "1주택 비과세 기준",
+      "headline": "집 팔기 전, 양도세부터",
+      "sub": "비과세와 중과까지 한 번에 따져 봐요",
+      "points": [
+        "1세대 1주택 비과세",
+        "장기보유특별공제",
+        "다주택 중과"
+      ],
+      "app": "양도소득세 계산기",
+      "cat": "세금 계산"
+    }
+  },
+  {
+    "id": "2026-12-07-acq-tax-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "취득세 계산기",
+    "tool": "acq-tax",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "집 살 때 집값만 생각하다가 취득세에서 놀라는 경우가 많아요.\n\n매매·증여·상속별 세율, 다주택 8%·12% 중과, 생애최초 감면, 지방교육세·농어촌특별세까지 합계를 계산해 주는 도구예요.",
+    "threads_topic": "취득세",
+    "instagram_caption": "집값 말고, 취득세도 준비하세요 🔑\n\n✔ 매매·증여·상속별 세율\n✔ 다주택 8%·12% 중과·생애최초 감면\n✔ 지방교육세·농어촌특별세 합계\n\n👉 프로필 링크에서 무료로 써보세요\n\n#취득세 #내집마련 #생애최초 #부동산 #신혼부부",
+    "link": "https://ilsangtool.github.io/tools/acq-tax/",
+    "images": [
+      "2026-12-07-acq-tax-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L3",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#dfe7e2",
+        "ink": "#1d3b33",
+        "acc": "#c2703d"
+      },
+      "fig": "8%·12%",
+      "figl": "다주택 중과",
+      "headline": "집값 말고, 취득세도 준비하세요",
+      "sub": "세금 합계까지 한 번에 보여 드려요",
+      "points": [
+        "매매·증여·상속 세율",
+        "생애최초 감면",
+        "지방교육세·농특세"
+      ],
+      "app": "취득세 계산기",
+      "cat": "세금 계산"
+    }
+  },
+  {
+    "id": "2026-12-07-holding-tax-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "재산세·종부세 계산기",
+    "tool": "holding-tax",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "집을 갖고 있으면 해마다 내는 재산세와 종부세.\n\n공시가격만 넣으면 재산세(1주택 특례)와 종합부동산세(공제·세액공제·농특세)를 한 번에 계산해 주는 도구예요.",
+    "threads_topic": "재산세",
+    "instagram_caption": "공시가격 하나로 보유세 끝 🏢\n\n✔ 재산세(1주택 특례)\n✔ 종부세 공제·세액공제\n✔ 농특세까지 한 번에\n\n👉 프로필 링크에서 무료로 써보세요\n\n#재산세 #종부세 #부동산 #절세 #세금꿀팁",
+    "link": "https://ilsangtool.github.io/tools/holding-tax/",
+    "images": [
+      "2026-12-07-holding-tax-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L4",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#312e4a",
+        "ink": "#efeefa",
+        "acc": "#b9a7e0"
+      },
+      "fig": "2 in 1",
+      "figl": "재산세·종부세",
+      "headline": "공시가격 하나로 보유세 끝",
+      "sub": "재산세와 종부세를 한 번에 계산해요",
+      "points": [
+        "1주택 특례 재산세",
+        "종부세 공제·세액공제",
+        "농특세까지 합계"
+      ],
+      "app": "재산세·종부세 계산기",
+      "cat": "세금 계산"
+    }
+  },
+  {
+    "id": "2026-12-07-home-loan-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "대출 상환·DSR 계산기",
+    "tool": "home-loan",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "대출이 여러 개면 내 DSR이 얼마인지 계산하기 어렵죠.\n\n여러 대출의 상환표를 한 번에 합산하고 대출별로도 확인할 수 있는 도구예요. 연소득 대비 DSR, 더 빌릴 수 있는 금액, 필요한 연봉까지 보여 줘요.",
+    "threads_topic": "대출",
+    "instagram_caption": "더 빌릴 수 있을까? DSR부터 💳\n\n✔ 여러 대출 상환표 합산\n✔ 연소득 대비 내 DSR\n✔ 추가 대출 가능 금액·필요한 연봉\n\n👉 프로필 링크에서 무료로 써보세요\n\n#DSR #주택담보대출 #내집마련 #대출 #재테크",
+    "link": "https://ilsangtool.github.io/tools/home-loan/",
+    "images": [
+      "2026-12-07-home-loan-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L6",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#10343b",
+        "ink": "#e8f1f0",
+        "acc": "#7fc6bd"
+      },
+      "fig": "DSR",
+      "figl": "내 한도 확인",
+      "headline": "더 빌릴 수 있을까? DSR부터",
+      "sub": "여러 대출을 한 번에 합산해 봐요",
+      "points": [
+        "대출별 상환표",
+        "연소득 대비 DSR",
+        "필요한 연봉"
+      ],
+      "app": "대출 상환·DSR 계산기",
+      "cat": "부동산"
+    }
+  },
+  {
+    "id": "2026-12-07-weekly-pay-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "알바 주휴수당·월급 계산기",
+    "tool": "weekly-pay",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "2027년 최저시급은 10,700원이에요. 2026년 10,320원에서 올라요.\n\n알바 주휴수당·월급 계산기에 두 해 기준이 모두 반영돼 있어서, 주휴수당과 월급, 3.3%·4대보험 실수령액까지 바로 계산할 수 있어요.",
+    "threads_topic": "최저임금",
+    "instagram_caption": "2027년 최저시급 10,700원 💰\n\n✔ 2026년 10,320원 · 2027년 10,700원 반영\n✔ 주휴수당·월급 계산\n✔ 3.3%·4대보험 실수령액\n\n👉 프로필 링크에서 무료로 써보세요\n\n#최저임금 #주휴수당 #알바 #알바생 #사장님",
+    "link": "https://ilsangtool.github.io/tools/weekly-pay/",
+    "images": [
+      "2026-12-07-weekly-pay-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L2",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#ffd23f",
+        "ink": "#0f3d33",
+        "acc": "#0f3d33"
+      },
+      "fig": "10,700원",
+      "figl": "2027년 최저시급",
+      "headline": "2027년 최저시급 10,700원",
+      "sub": "주휴수당과 실수령액까지 새 기준으로 계산해요",
+      "points": [
+        "주휴수당 계산",
+        "월급 계산",
+        "3.3%·4대보험 실수령액"
+      ],
+      "app": "알바 주휴수당·월급 계산기",
+      "cat": "생활 계산"
+    }
+  },
+  {
+    "id": "2026-12-07-dutch-pay-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "더치페이·모임 정산 계산기",
+    "tool": "dutch-pay",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "1차는 내가, 2차는 다른 사람이 냈을 때 정산이 제일 복잡하죠.\n\n결제자가 달라도 누가 누구에게 얼마 보내면 되는지, 송금 횟수를 최소로 정리해 주는 더치페이 계산기예요.",
+    "threads_topic": "모임",
+    "instagram_caption": "누가 누구에게 얼마, 한 번에 🧮\n\n✔ 1차·2차 결제자가 달라도 OK\n✔ 송금 횟수 최소로 정리\n✔ 회원가입 없이 무료\n\n👉 프로필 링크에서 무료로 써보세요\n\n#더치페이 #모임정산 #총무 #송년회 #생활꿀팁",
+    "link": "https://ilsangtool.github.io/tools/dutch-pay/",
+    "images": [
+      "2026-12-07-dutch-pay-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L3",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#f2e6e9",
+        "ink": "#3b1f2b",
+        "acc": "#c25b78"
+      },
+      "fig": "1·2차",
+      "figl": "결제자가 달라도",
+      "headline": "누가 누구에게 얼마, 한 번에",
+      "sub": "송금 횟수를 최소로 정리해요",
+      "points": [
+        "1차 결제",
+        "2차 결제",
+        "최소 송금 정리"
+      ],
+      "app": "더치페이·모임 정산 계산기",
+      "cat": "생활 계산"
+    }
+  },
+  {
+    "id": "2026-12-07-date-calc-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "D-day·전역일·만나이 계산기",
+    "tool": "date-calc",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "\"우리 오늘 며칠째야?\" 물으면 바로 대답 나오세요?\n\n디데이, 100일·1000일 기념일, 날짜 더하기, 군 전역일, 만 나이를 한 화면에서 계산해 주는 도구예요.",
+    "threads_topic": "디데이",
+    "instagram_caption": "중요한 날, 손으로 세지 마세요 📅\n\n✔ 디데이·100일·1000일 기념일\n✔ 군 전역일·날짜 더하기\n✔ 만 나이\n\n👉 프로필 링크에서 무료로 써보세요\n\n#디데이 #기념일 #전역일 #만나이 #커플",
+    "link": "https://ilsangtool.github.io/tools/date-calc/",
+    "images": [
+      "2026-12-07-date-calc-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L6",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#e7eef8",
+        "ink": "#1b2a4a",
+        "acc": "#4a6fd1"
+      },
+      "fig": "D-100",
+      "figl": "기념일·전역일",
+      "headline": "중요한 날, 손으로 세지 마세요",
+      "sub": "디데이부터 만 나이까지 한 화면에서",
+      "points": [
+        "100일·1000일 기념일",
+        "군 전역일",
+        "날짜 더하기·만 나이"
+      ],
+      "app": "D-day·전역일·만나이 계산기",
+      "cat": "생활 계산"
+    }
+  },
+  {
+    "id": "2026-12-07-review-policy-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "리뷰 운영정책 고지문 생성기",
+    "tool": "review-policy",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "2026년 개정 전자상거래법으로 리뷰 공개 의무가 생겼어요.\n\n질문 6개에 답하면 우리 가게 리뷰 운영정책 고지문과 상세페이지에 붙일 HTML 코드가 완성되는 도구예요.",
+    "threads_topic": "스마트스토어",
+    "instagram_caption": "리뷰 공개 의무, 고지문으로 대비 ⭐\n\n✔ 2026년 개정 전자상거래법 대응\n✔ 질문 6개면 완성\n✔ 고지문 + HTML 코드\n\n👉 프로필 링크에서 무료로 써보세요\n\n#스마트스토어 #악성리뷰 #온라인셀러 #쇼핑몰창업 #자영업자",
+    "link": "https://ilsangtool.github.io/tools/review-policy/",
+    "images": [
+      "2026-12-07-review-policy-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L4",
+      "invert": false,
+      "serif": true,
+      "colors": {
+        "bg": "#0f3d33",
+        "ink": "#ffffff",
+        "acc": "#ffd23f"
+      },
+      "fig": "6문항",
+      "figl": "답하면 고지문 완성",
+      "headline": "리뷰 공개 의무, 고지문으로 대비",
+      "sub": "질문에 답하면 고지문과 HTML 코드가 완성돼요",
+      "points": [
+        "2026년 개정 전자상거래법",
+        "질문 6개로 완성",
+        "HTML 코드 제공"
+      ],
+      "app": "리뷰 운영정책 고지문 생성기",
+      "cat": "매장·쇼핑몰 운영"
+    }
+  },
+  {
+    "id": "2026-12-07-refund-policy-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "환불·교환 규정 고지문 생성기",
+    "tool": "refund-policy",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "\"세일 상품은 환불 불가\" 이 문구, 법에 어긋날 수 있어요.\n\n온라인 7일 청약철회 기준을 반영해 환불·교환 규정 고지문을 만들고, 법에 맞지 않는 문구는 자동으로 걸러 주는 도구예요.",
+    "threads_topic": "쇼핑몰",
+    "instagram_caption": "\"세일 상품 환불 불가\" 괜찮을까요?\n\n✔ 온라인 7일 청약철회 기준 반영\n✔ 법에 어긋나는 문구 자동 필터\n✔ 환불·교환 고지문 완성\n\n👉 프로필 링크에서 무료로 써보세요\n\n#스마트스토어 #쇼핑몰운영 #환불규정 #온라인셀러 #소상공인",
+    "link": "https://ilsangtool.github.io/tools/refund-policy/",
+    "images": [
+      "2026-12-07-refund-policy-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L5",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#ffffff",
+        "ink": "#1a1a1a",
+        "acc": "#2f6b4f"
+      },
+      "fig": "7일",
+      "figl": "청약철회 기준",
+      "headline": "\"세일 상품 환불 불가\" 괜찮을까요?",
+      "sub": "법에 어긋나는 문구는 자동으로 걸러요",
+      "points": [
+        "7일 청약철회",
+        "잘못된 문구 필터",
+        "고지문 자동 작성"
+      ],
+      "app": "환불·교환 규정 고지문 생성기",
+      "cat": "매장·쇼핑몰 운영"
+    }
+  },
+  {
+    "id": "2026-12-07-noshow-policy-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "예약·노쇼 규정 문구 생성기",
+    "tool": "noshow-policy",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "2025년 12월에 노쇼 위약금 기준이 바뀌었어요(20%·40%).\n\n바뀐 기준을 반영해 예약·노쇼 규정 문구와 예약 확정 문자, 매장 공지를 한 번에 만들어 주는 도구예요.",
+    "threads_topic": "노쇼",
+    "instagram_caption": "노쇼 위약금, 새 기준으로 🍽\n\n✔ 2025.12 개정 위약금 기준(20%·40%)\n✔ 예약 확정 문자\n✔ 매장 공지문\n\n👉 프로필 링크에서 무료로 써보세요\n\n#노쇼 #노쇼방지 #예약제 #자영업자 #식당창업",
+    "link": "https://ilsangtool.github.io/tools/noshow-policy/",
+    "images": [
+      "2026-12-07-noshow-policy-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L1",
+      "invert": false,
+      "serif": true,
+      "colors": {
+        "bg": "#3a2a20",
+        "ink": "#f3e9dc",
+        "acc": "#d9a066"
+      },
+      "fig": "20%·40%",
+      "figl": "노쇼 위약금 기준",
+      "headline": "노쇼 위약금, 새 기준으로",
+      "sub": "예약 확정 문자와 매장 공지를 한 번에",
+      "points": [
+        "2025.12 개정 기준",
+        "예약 확정 문자",
+        "매장 공지문"
+      ],
+      "app": "예약·노쇼 규정 문구 생성기",
+      "cat": "매장·쇼핑몰 운영"
+    }
+  },
+  {
+    "id": "2026-12-07-closed-notice-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "휴무·임시휴업 안내문 만들기",
+    "tool": "closed-notice",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "갑자기 쉬어야 할 때 안내문 만드는 것도 일이죠.\n\n날짜만 고르면 A4 인쇄용 안내문, SNS 이미지, 네이버 플레이스 공지 문구가 한 번에 완성되는 도구예요.",
+    "threads_topic": "자영업",
+    "instagram_caption": "휴무 안내, 날짜만 고르세요 🪧\n\n✔ A4 인쇄용 안내문\n✔ SNS 이미지\n✔ 네이버 플레이스 공지 문구\n\n👉 프로필 링크에서 무료로 써보세요\n\n#휴무안내 #임시휴업 #자영업자 #소상공인 #가게운영",
+    "link": "https://ilsangtool.github.io/tools/closed-notice/",
+    "images": [
+      "2026-12-07-closed-notice-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L2",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#e9ebe4",
+        "ink": "#2a2a28",
+        "acc": "#d64b3b"
+      },
+      "fig": "A4",
+      "figl": "인쇄용 안내문",
+      "headline": "휴무 안내, 날짜만 고르세요",
+      "sub": "문에 붙일 안내문부터 SNS·플레이스 공지까지",
+      "points": [
+        "A4 인쇄용 안내문",
+        "SNS 이미지",
+        "네이버 플레이스 문구"
+      ],
+      "app": "휴무·임시휴업 안내문 만들기",
+      "cat": "매장·쇼핑몰 운영"
+    }
+  },
+  {
+    "id": "2026-12-07-short-video-launch",
+    "scheduled_at": "2026-12-07T21:17:00+09:00",
+    "app": "숏폼 영상 만들기",
+    "tool": "short-video",
+    "type": "launch",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "가게 소식을 숏폼으로 올리고 싶은데 편집이 막막하다면.\n\n알릴 내용을 쓰면 빠진 항목을 묻고 구성안 3가지를 보여 주는 도구예요. 사진이 없어도 가격표·달력·지도 그림으로 채워 30~60초 영상으로 저장해요.",
+    "threads_topic": "숏폼",
+    "instagram_caption": "알릴 내용만 쓰면 숏폼이 됩니다 🎬\n\n✔ 빠진 항목은 질문으로 채움\n✔ 구성안 3가지 제안\n✔ 사진 없어도 30~60초 영상 완성\n\n👉 프로필 링크에서 무료로 써보세요\n\n#숏폼 #릴스 #가게홍보 #소상공인마케팅 #자영업자",
+    "link": "https://ilsangtool.github.io/tools/short-video/",
+    "images": [
+      "2026-12-07-short-video-launch.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L6",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#121417",
+        "ink": "#f2f2f2",
+        "acc": "#8fb3ff"
+      },
+      "fig": "30~60초",
+      "figl": "숏폼 영상",
+      "headline": "알릴 내용만 쓰면 숏폼이 됩니다",
+      "sub": "사진이 없어도 영상으로 만들어요",
+      "points": [
+        "빠진 항목 질문",
+        "구성안 3가지",
+        "가격표·달력·지도 그림"
+      ],
+      "app": "숏폼 영상 만들기",
+      "cat": "영상 도구"
     }
   }
 ]

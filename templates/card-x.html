@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- 카드 X: 일상툴 고급 카드 · 1080×1350
+     레이아웃 6종(L1~L6) × 도구별 색 조합 → 게시물마다 다른 디자인
+     L1 모뉴먼트(큰 숫자) · L2 상하 분할 · L3 영수증 슬립 · L4 세로 레일 · L5 액자 · L6 배경 숫자 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; }
+  body {
+    --bg: {{xbg}}; --ink: {{xink}}; --acc: {{xacc}};
+    --sans: "Pretendard", "Noto Sans CJK KR", sans-serif;
+    --serif: "Noto Serif CJK KR", "Noto Serif KR", serif;
+    font-family: var(--sans); background: var(--bg); color: var(--ink);
+    word-break: keep-all; overflow: hidden; position: relative;
+  }
+  .serif h1, .serif .fig { font-family: var(--serif); font-weight: 700; letter-spacing: -0.03em; }
+  h1, .sub { text-wrap: balance; }
+  ul { list-style: none; }
+  li em { display: none; }
+  .brand { font-size: 28px; font-weight: 700; letter-spacing: -0.01em; display: flex; align-items: center; gap: 12px; }
+  .brand::before { content: ''; width: 22px; height: 22px; border-radius: 50%; border: 6px solid var(--acc); }
+  .cat { font-size: 26px; opacity: .62; }
+  .app { font-size: 30px; font-weight: 700; }
+  .cta { font-size: 24px; opacity: .62; }
+  .fig { font-weight: 800; letter-spacing: -0.05em; line-height: .95; color: var(--acc); }
+  .figl { font-size: 26px; opacity: .7; margin-top: 12px; }
+  h1 { font-weight: 800; letter-spacing: -0.045em; line-height: 1.14; }
+  .sub { opacity: .72; line-height: 1.5; font-weight: 500; }
+
+  /* L1 모뉴먼트: 큰 숫자가 주인공, 왼쪽 정렬 */
+  .L1 .wrap { height: 100%; padding: 90px 92px 84px; display: flex; flex-direction: column; }
+  .L1 .head { display: flex; justify-content: space-between; align-items: center; }
+  .L1 .main { flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0; }
+  .L1 .fig { font-size: 230px; }
+  .L1 h1 { font-size: 76px; margin-top: 56px; }
+  .L1 .sub { font-size: 32px; margin-top: 22px; }
+  .L1 ul { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 44px; }
+  .L1 li { font-size: 26px; font-weight: 600; border: 1.5px solid currentColor; border-radius: 999px; padding: 10px 22px; opacity: .85; }
+  .L1 .foot { display: flex; justify-content: space-between; align-items: flex-end; border-top: 1.5px solid currentColor; padding-top: 26px; }
+
+  /* L2 상하 분할: 위 색면에 제목, 아래 흰 면에 내용 */
+  .L2 .top { height: 760px; padding: 90px 92px 70px; display: flex; flex-direction: column; justify-content: space-between; }
+  .L2 .head { display: flex; justify-content: space-between; }
+  .L2 h1 { font-size: 88px; }
+  .L2 .low { position: absolute; left: 0; right: 0; bottom: 0; height: 590px; background: var(--ink); color: var(--bg); padding: 64px 92px 80px; display: grid; grid-template-columns: 1fr 300px; gap: 40px; }
+  .L2 .low .sub { grid-column: 1 / -1; font-size: 32px; opacity: .78; }
+  .L2 .fig { font-size: 120px; color: var(--acc); }
+  .L2 ul { display: flex; flex-direction: column; gap: 18px; }
+  .L2 li { font-size: 30px; font-weight: 600; padding-left: 30px; position: relative; }
+  .L2 li::before { content: ''; position: absolute; left: 0; top: 16px; width: 14px; height: 3px; background: var(--acc); }
+  .L2 .foot { position: absolute; left: 92px; right: 92px; bottom: 70px; display: flex; justify-content: space-between; color: var(--bg); }
+
+  /* L3 영수증 슬립: 색 배경 위 종이 한 장 */
+  .L3 { display: grid; place-items: center; }
+  .L3 .slip { width: 840px; background: #fffdf9; color: #1d1d1b; padding: 72px 70px 64px; position: relative; box-shadow: 0 30px 70px rgba(0,0,0,.25); }
+  .L3 .slip::before, .L3 .slip::after { content: ''; position: absolute; left: 0; right: 0; height: 18px; background: radial-gradient(circle at 9px 0, transparent 9px, #fffdf9 10px) 0 0 / 18px 18px repeat-x; }
+  .L3 .slip::before { top: -17px; transform: scaleY(-1); }
+  .L3 .slip::after { bottom: -17px; }
+  .L3 .head { display: flex; justify-content: space-between; font-size: 24px; padding-bottom: 26px; border-bottom: 2px dashed #c9c5bd; }
+  .L3 .brand::before { border-color: color-mix(in srgb, var(--acc) 70%, #1d1d1b); }
+  .L3 h1 { font-size: 70px; margin-top: 40px; }
+  .L3 .sub { font-size: 28px; margin-top: 16px; }
+  .L3 ul { margin-top: 36px; border-top: 2px dashed #c9c5bd; padding-top: 18px; }
+  .L3 li { display: flex; justify-content: space-between; font-size: 28px; padding: 12px 0; font-weight: 600; }
+  .L3 li::after { content: '포함'; font-weight: 500; opacity: .55; }
+  .L3 .total { display: flex; justify-content: space-between; align-items: baseline; margin-top: 18px; padding-top: 22px; border-top: 3px solid #1d1d1b; }
+  .L3 .total span { font-size: 26px; font-weight: 700; }
+  .L3 .fig { font-size: 64px; color: color-mix(in srgb, var(--acc) 70%, #1d1d1b); }
+  .L3 .foot { display: flex; justify-content: space-between; margin-top: 34px; font-size: 24px; }
+  .L3 .app { font-size: 26px; }
+
+  /* L4 세로 레일: 왼쪽 세로 띠에 도구 이름 */
+  .L4 .rail { position: absolute; left: 0; top: 0; bottom: 0; width: 150px; background: var(--acc); color: var(--bg); display: flex; align-items: center; justify-content: center; }
+  .L4 .rail .app { writing-mode: vertical-rl; font-size: 34px; letter-spacing: .04em; }
+  .L4 .wrap { position: absolute; left: 150px; right: 0; top: 0; bottom: 0; padding: 90px 84px 84px; display: flex; flex-direction: column; }
+  .L4 .head { display: flex; justify-content: space-between; }
+  .L4 .main { flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0; }
+  .L4 h1 { font-size: 84px; }
+  .L4 .sub { font-size: 31px; margin-top: 26px; }
+  .L4 ul { margin-top: 46px; counter-reset: n; }
+  .L4 li { font-size: 30px; font-weight: 600; padding: 18px 0; border-top: 1.5px solid color-mix(in srgb, var(--ink) 25%, transparent); }
+  .L4 .figbox { display: flex; justify-content: space-between; align-items: flex-end; }
+  .L4 .fig { font-size: 150px; }
+
+  /* L5 액자: 가는 테두리 안 가운데 정렬 */
+  .L5 .frame { position: absolute; inset: 44px; border: 2px solid var(--acc); }
+  .L5 .wrap { position: absolute; inset: 44px; padding: 76px 80px 70px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .L5 .main { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 0; }
+  .L5 .ring { width: 300px; height: 300px; border-radius: 50%; border: 2px solid var(--acc); display: grid; place-items: center; padding: 20px; }
+  .L5 .fig { font-size: 96px; }
+  .L5 .figl { font-size: 22px; margin-top: 8px; }
+  .L5 h1 { font-size: 72px; margin-top: 54px; }
+  .L5 .sub { font-size: 30px; margin-top: 20px; }
+  .L5 ul { display: flex; gap: 0; margin-top: 40px; }
+  .L5 li { font-size: 25px; font-weight: 600; padding: 0 24px; }
+  .L5 li + li { border-left: 1.5px solid var(--acc); }
+  .L5 .foot { display: flex; flex-direction: column; gap: 6px; align-items: center; }
+
+  /* L6 배경 숫자: 거대한 숫자를 배경에 깔고 제목은 아래 */
+  .L6 .ghost { position: absolute; right: -30px; top: 120px; font-size: 360px; font-weight: 800; letter-spacing: -0.06em; color: var(--acc); opacity: .9; line-height: .9; white-space: nowrap; text-align: right; }
+  .L6.serif .ghost { font-family: var(--serif); }
+  .L6 .wrap { position: absolute; inset: 0; padding: 90px 92px 84px; display: flex; flex-direction: column; }
+  .L6 .head { display: flex; justify-content: space-between; }
+  .L6 .hl { margin-top: auto; }
+  .L6 h1 { font-size: 92px; }
+  .L6 .sub { font-size: 32px; margin-top: 24px; }
+  .L6 ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 52px; }
+  .L6 li { font-size: 26px; font-weight: 600; border-top: 4px solid var(--acc); padding-top: 16px; line-height: 1.35; }
+  .L6 .foot { display: flex; justify-content: space-between; margin-top: 56px; }
+</style>
+</head>
+<body class="{{layout}} {{xserif}}">
+  <!-- L1 -->
+  <div class="wrap only-L1">
+    <div class="head"><div class="brand">{{brand}}</div><div class="cat">{{cat}}</div></div>
+    <div class="main"><div class="fig">{{fig}}</div><div class="figl">{{figl}}</div><h1>{{headline}}</h1><p class="sub">{{sub}}</p><ul>{{points}}</ul></div>
+    <div class="foot"><div class="app">{{app}}</div><div class="cta">프로필 링크에서 무료로</div></div>
+  </div>
+  <!-- L2 -->
+  <div class="only-L2">
+    <div class="top"><div class="head"><div class="brand">{{brand}}</div><div class="cat">{{cat}}</div></div><div class="hl"><h1>{{headline}}</h1></div></div>
+    <div class="low"><p class="sub">{{sub}}</p><ul>{{points}}</ul><div><div class="fig">{{fig}}</div><div class="figl">{{figl}}</div></div></div>
+    <div class="foot"><div class="app">{{app}}</div><div class="cta">프로필 링크에서 무료로</div></div>
+  </div>
+  <!-- L3 -->
+  <div class="slip only-L3">
+    <div class="head"><div class="brand">{{brand}}</div><div>{{cat}}</div></div>
+    <div class="main"><h1>{{headline}}</h1><p class="sub">{{sub}}</p></div>
+    <ul>{{points}}</ul>
+    <div class="total"><span>{{figl}}</span><div class="fig">{{fig}}</div></div>
+    <div class="foot"><div class="app">{{app}}</div><div>무료 · 프로필 링크</div></div>
+  </div>
+  <!-- L4 -->
+  <div class="only-L4">
+    <div class="rail"><div class="app">{{app}}</div></div>
+    <div class="wrap">
+      <div class="head"><div class="brand">{{brand}}</div><div class="cat">{{cat}}</div></div>
+      <div class="main"><h1>{{headline}}</h1><p class="sub">{{sub}}</p><ul>{{points}}</ul></div>
+      <div class="figbox"><div><div class="fig">{{fig}}</div><div class="figl">{{figl}}</div></div><div class="cta">프로필 링크에서 무료로</div></div>
+    </div>
+  </div>
+  <!-- L5 -->
+  <div class="only-L5"><div class="frame"></div>
+    <div class="wrap">
+      <div class="brand">{{brand}}</div>
+      <div class="main"><div class="ring"><div><div class="fig">{{fig}}</div><div class="figl">{{figl}}</div></div></div><h1>{{headline}}</h1><p class="sub">{{sub}}</p><ul>{{points}}</ul></div>
+      <div class="foot"><div class="app">{{app}}</div><div class="cta">프로필 링크에서 무료로</div></div>
+    </div>
+  </div>
+  <!-- L6 -->
+  <div class="only-L6"><div class="ghost">{{fig}}</div>
+    <div class="wrap">
+      <div class="head"><div class="brand">{{brand}}</div><div class="cat">{{cat}}</div></div>
+      <div class="hl"><h1>{{headline}}</h1><p class="sub">{{sub}}</p><ul>{{points}}</ul></div>
+      <div class="foot"><div class="app">{{app}}</div><div class="cta">{{figl}} · 프로필 링크에서 무료로</div></div>
+    </div>
+  </div>
+<script>
+(() => {
+  // 선택한 레이아웃 외의 블록은 지움 (렌더러의 넘침 맞춤이 올바른 .main/h1을 보도록)
+  const L = document.body.classList[0];
+  document.querySelectorAll('[class*="only-"]').forEach((el) => { if (!el.classList.contains('only-' + L)) el.remove(); });
+  // 숫자가 칸을 넘으면 줄임
+  document.querySelectorAll('.fig, .ghost').forEach((f) => {
+    const box = f.parentElement; let s = parseFloat(getComputedStyle(f).fontSize);
+    const limit = f.classList.contains('ghost') ? 1080 : box.clientWidth;
+    while (f.scrollWidth > limit && s > 40) { s -= 6; f.style.fontSize = s + 'px'; }
+  });
+})();
+</script>
+</body>
+</html>
