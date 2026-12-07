@@ -30,9 +30,12 @@
     "result": {
       "threads": {
         "status": "published",
-        "id": "18659168074005517",
-        "published_at": "2026-12-07T10:51:14.161Z",
-        "link_reply": "18120508814334859"
+        "id": "17923270071525161",
+        "published_at": "2026-12-07T13:10:28.534Z",
+        "reposted": true,
+        "link_reply": "18020592725750766",
+        "old_id": "18659168074005517",
+        "old_deleted": false
       },
       "instagram": {
         "status": "published",
