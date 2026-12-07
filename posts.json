@@ -118,6 +118,18 @@
       ],
       "app": "PDF 변환·나누기·합치기·편집",
       "cat": "문서 도구"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:20:49.408Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:20:49.409Z"
+      }
     }
   },
   {
