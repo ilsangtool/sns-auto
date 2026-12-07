@@ -901,14 +901,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:37:46.377Z"
+        "status": "published",
+        "id": "18344399386274058",
+        "published_at": "2026-12-07T12:38:01.381Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:37:46.377Z"
+        "status": "published",
+        "id": "18667522357063769",
+        "published_at": "2026-12-07T12:38:15.669Z"
       }
     }
   },
@@ -950,6 +950,18 @@
       ],
       "app": "예약·노쇼 규정 문구 생성기",
       "cat": "매장·쇼핑몰 운영"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:38:55.816Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:38:55.816Z"
+      }
     }
   },
   {
