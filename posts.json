@@ -173,14 +173,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:21:49.394Z"
+        "status": "published",
+        "id": "18143677492725422",
+        "published_at": "2026-12-07T12:22:04.299Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:21:49.394Z"
+        "status": "published",
+        "id": "18122308325091145",
+        "published_at": "2026-12-07T12:22:20.357Z"
       }
     }
   },
@@ -222,6 +222,18 @@
       ],
       "app": "증명사진 규격 자르기",
       "cat": "사진 도구"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:23:00.515Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:23:00.515Z"
+      }
     }
   },
   {
