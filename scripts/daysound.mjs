@@ -53,7 +53,8 @@ const pieces = v.title
   .replace(/\[[^\]]*\]|\([^)]*\)/g, ' ')
   .split(/\s*\|\s*|\s*\p{Extended_Pictographic}️?\s*/u)
   .map((s) => s.replace(EMOJI, '').replace(/\d+\s*(?:시간|분|Hours?|Min)\b/gi, '').replace(/\s+/g, ' ').trim())
-  .filter((s) => s && !(durM && s === durM[0]) && !/^\d+\s*(시간|분|hours?|min)$/i.test(s));
+  .map((s) => s.replace(/^[\s·,\-–]+|[\s·,\-–]+$/g, ''))
+  .filter((s) => /[0-9A-Za-z가-힣]/.test(s));
 const ranked = [...pieces].sort((a, b) => hangul(b) - hangul(a));   // 한글이 가장 많은 부분을 큰 제목으로
 const head = (ranked[0] && hangul(ranked[0]) > 0 ? ranked[0] : pieces[0]) || v.title;
 // 부제: 나머지 부분을 통째로 이어 붙이되 40자를 넘기지 않음 (단어 중간에서 자르지 않음)
