@@ -1057,14 +1057,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:41:11.804Z"
+        "status": "published",
+        "id": "17996376381115869",
+        "published_at": "2026-12-07T12:41:27.269Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:41:11.804Z"
+        "status": "published",
+        "id": "18111272753634423",
+        "published_at": "2026-12-07T12:41:42.113Z"
       }
     }
   },
@@ -1094,6 +1094,18 @@
       "mood": "모두가 돌아간 늦은 밤의 도서관, 초록색 스탠드 불빛 아래 펼쳐 둔 책과 조용히 넘어가는 페이지 소리만 남았어요.",
       "bg": "https://i.ytimg.com/vi/BnIuMvGQxu8/maxresdefault.jpg",
       "bg2": "https://i.ytimg.com/vi/BnIuMvGQxu8/hqdefault.jpg"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:42:22.267Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:42:22.267Z"
+      }
     }
   }
 ]
