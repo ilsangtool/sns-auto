@@ -613,6 +613,18 @@
       "mood": "계단을 내려가면 나오는 작은 재즈바, 벽돌 벽에 따뜻한 조명이 비추고 무대 위 악기들이 조용히 연주를 기다려요.",
       "bg": "https://i.ytimg.com/vi/JKjdUP-ha6I/maxresdefault.jpg",
       "bg2": "https://i.ytimg.com/vi/JKjdUP-ha6I/hqdefault.jpg"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T10:51:56.697Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T10:51:56.697Z"
+      }
     }
   }
 ]
