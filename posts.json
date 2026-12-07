@@ -225,14 +225,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:23:00.515Z"
+        "status": "published",
+        "id": "17929797891435400",
+        "published_at": "2026-12-07T12:23:13.111Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:23:00.515Z"
+        "status": "published",
+        "id": "18029790545936838",
+        "published_at": "2026-12-07T12:23:28.223Z"
       }
     }
   },
@@ -274,6 +274,18 @@
       ],
       "app": "장부·회계 프로그램",
       "cat": "회계·세무"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:24:08.427Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:24:08.427Z"
+      }
     }
   },
   {
