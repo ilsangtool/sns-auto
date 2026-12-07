@@ -277,14 +277,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:24:08.427Z"
+        "status": "published",
+        "id": "18119930630175768",
+        "published_at": "2026-12-07T12:24:22.661Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:24:08.427Z"
+        "status": "published",
+        "id": "17982006264161132",
+        "published_at": "2026-12-07T12:24:40.297Z"
       }
     }
   },
@@ -326,6 +326,18 @@
       ],
       "app": "세무 계산기·신고 일정",
       "cat": "회계·세무"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:25:20.460Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:25:20.460Z"
+      }
     }
   },
   {
