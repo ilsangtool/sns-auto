@@ -65,7 +65,7 @@
   {
     "id": "2026-12-13-weekly-pay-5",
     "week": "2026-12-07",
-    "scheduled_at": "2026-12-07T17:00:00+09:00",
+    "scheduled_at": "2026-12-07T19:50:00+09:00",
     "app": "알바 주휴수당·월급 계산기",
     "type": "공감형",
     "platforms": [
@@ -89,18 +89,6 @@
       "app": "알바 주휴수당·월급 계산기",
       "cat": "급여 계산",
       "design": "A"
-    },
-    "result": {
-      "threads": {
-        "status": "published",
-        "id": "18102625757442969",
-        "published_at": "2026-12-07T08:01:32.211Z"
-      },
-      "instagram": {
-        "status": "published",
-        "id": "18128784022714864",
-        "published_at": "2026-12-07T08:05:07.245Z"
-      }
     }
   },
   {
@@ -589,7 +577,7 @@
   },
   {
     "id": "2026-12-07-daysound-JKjdUP-ha6I",
-    "scheduled_at": "2026-12-07T17:30:00+09:00",
+    "scheduled_at": "2026-12-07T19:50:00+09:00",
     "app": "Day & Sound",
     "type": "플레이리스트",
     "youtube_id": "JKjdUP-ha6I",
@@ -613,18 +601,6 @@
       "mood": "계단을 내려가면 나오는 작은 재즈바, 벽돌 벽에 따뜻한 조명이 비추고 무대 위 악기들이 조용히 연주를 기다려요.",
       "bg": "https://i.ytimg.com/vi/JKjdUP-ha6I/maxresdefault.jpg",
       "bg2": "https://i.ytimg.com/vi/JKjdUP-ha6I/hqdefault.jpg"
-    },
-    "result": {
-      "threads": {
-        "status": "published",
-        "id": "18001384248061856",
-        "published_at": "2026-12-07T08:33:59.451Z"
-      },
-      "instagram": {
-        "status": "published",
-        "id": "18095593265236327",
-        "published_at": "2026-12-07T08:34:12.957Z"
-      }
     }
   }
 ]
