@@ -953,14 +953,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:38:55.816Z"
+        "status": "published",
+        "id": "18109667411370900",
+        "published_at": "2026-12-07T12:39:10.972Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:38:55.816Z"
+        "status": "published",
+        "id": "18143699872527575",
+        "published_at": "2026-12-07T12:39:25.847Z"
       }
     }
   },
@@ -1002,6 +1002,18 @@
       ],
       "app": "휴무·임시휴업 안내문 만들기",
       "cat": "매장·쇼핑몰 운영"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:40:06.114Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:40:06.114Z"
+      }
     }
   },
   {
