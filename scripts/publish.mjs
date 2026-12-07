@@ -72,12 +72,28 @@ async function publishContainer(base, user, token, creationId) {
   }
 }
 
+
+// 게시할 때 해당 링크(일상툴 도구 주소, Day & Sound는 유튜브 영상 주소)를 본문에 붙인다
+// - 인스타: 해시태그 줄 앞에 넣음 (캡션 링크는 눌리지 않지만 주소를 보고 찾아갈 수 있게)
+// - 스레드: 맨 끝에 넣음 (눌리는 링크). 500자를 넘으면 붙이지 않음
+function withLink(text, link, platform) {
+  text = text || '';
+  if (!link || text.includes(link)) return text;
+  const line = `🔗 ${link}`;
+  if (platform === 'instagram') {
+    const m = text.match(/\n\n(#[^\n]*)\s*$/);
+    return m ? `${text.slice(0, m.index)}\n\n${line}\n\n${m[1]}` : `${text}\n\n${line}`;
+  }
+  const out = `${text}\n\n${line}`;
+  return [...out].length <= 500 ? out : text;
+}
+
 // ───────── 인스타그램 ─────────
 async function publishInstagram(post, st) {
   if (!IG.token) throw new Error('IG_ACCESS_TOKEN 없음');
   if (post.video) {
     // 릴스: 영상 처리에 시간이 걸려 최대 5분 대기
-    const caption = post.instagram_caption || post.threads_text;
+    const caption = withLink(post.instagram_caption || post.threads_text, post.link, 'instagram');
     const { id: containerId } = await call('POST', `${IG.base}/${IG.user}/media`, {
       media_type: 'REELS', video_url: imageUrl(post.video), caption, share_to_feed: 'true', thumb_offset: '1500', access_token: IG.token,
     });
@@ -88,7 +104,7 @@ async function publishInstagram(post, st) {
   const images = post.images || [];
   if (images.length === 0) throw new Error('인스타그램은 이미지가 1장 이상 필요합니다');
   if (images.some((n) => !/\.jpe?g$/i.test(n))) throw new Error('인스타그램 API는 JPEG 이미지만 받습니다');
-  const caption = post.instagram_caption || post.threads_text;
+  const caption = withLink(post.instagram_caption || post.threads_text, post.link, 'instagram');
   const t = IG.token;
   const mediaUrl = `${IG.base}/${IG.user}/media`;
 
@@ -112,7 +128,7 @@ async function publishInstagram(post, st) {
 // ───────── 스레드 ─────────
 async function publishThreads(post, st) {
   if (!TH.token) throw new Error('THREADS_ACCESS_TOKEN 없음');
-  const text = post.threads_text || '';
+  const text = withLink(post.threads_text, post.link, 'threads');
   if ([...text].length > 500) throw new Error(`스레드 본문이 500자를 넘습니다 (${[...text].length}자)`);
   const images = post.images || [];
   const t = TH.token;
@@ -237,7 +253,7 @@ for (const post of due) {
     const fn = PUBLISHERS[platform];
 
     if (DRY_RUN) {
-      console.log(`🧪 [미리보기] ${post.id} → ${platform}\n${platform === 'instagram' ? post.instagram_caption : post.threads_text}\n이미지: ${(post.images || []).map((n) => imageUrl(n)).join(', ') || '없음'}${post.video ? `\n영상: ${imageUrl(post.video)}` : ''}\n`);
+      console.log(`🧪 [미리보기] ${post.id} → ${platform}\n${withLink(platform === 'instagram' ? post.instagram_caption : post.threads_text, post.link, platform)}\n이미지: ${(post.images || []).map((n) => imageUrl(n)).join(', ') || '없음'}${post.video ? `\n영상: ${imageUrl(post.video)}` : ''}\n`);
       continue;
     }
 
