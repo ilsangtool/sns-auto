@@ -58,6 +58,20 @@ async function waitReady(base, token, id, field, tries = 20) {
   throw new Error('컨테이너 처리 시간 초과');
 }
 
+
+// 게시 요청: "Media ID is not available"은 처리 직후 너무 빨리 요청했다는 뜻(게시 안 됨) → 기다렸다 다시 요청
+async function publishContainer(base, user, token, creationId) {
+  for (let i = 1; ; i++) {
+    try {
+      return (await call('POST', `${base}/${user}/media_publish`, { creation_id: creationId, access_token: token })).id;
+    } catch (err) {
+      if (i >= 6 || !/Media ID is not available/i.test(err.message)) throw err;
+      console.log(`   게시 준비 대기 후 재요청 (${i}/5)`);
+      await sleep(10000);
+    }
+  }
+}
+
 // ───────── 인스타그램 ─────────
 async function publishInstagram(post, st) {
   if (!IG.token) throw new Error('IG_ACCESS_TOKEN 없음');
@@ -69,8 +83,7 @@ async function publishInstagram(post, st) {
     });
     await waitReady(IG.base, IG.token, containerId, 'status_code', 60);
     st.sent = true;
-    const { id } = await call('POST', `${IG.base}/${IG.user}/media_publish`, { creation_id: containerId, access_token: IG.token });
-    return id;
+    return publishContainer(IG.base, IG.user, IG.token, containerId);
   }
   const images = post.images || [];
   if (images.length === 0) throw new Error('인스타그램은 이미지가 1장 이상 필요합니다');
@@ -93,8 +106,7 @@ async function publishInstagram(post, st) {
   }
   await waitReady(IG.base, t, containerId, 'status_code');
   st.sent = true;
-  const { id } = await call('POST', `${IG.base}/${IG.user}/media_publish`, { creation_id: containerId, access_token: t });
-  return id;
+  return publishContainer(IG.base, IG.user, t, containerId);
 }
 
 // ───────── 스레드 ─────────
