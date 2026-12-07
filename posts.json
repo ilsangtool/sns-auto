@@ -170,6 +170,18 @@
       ],
       "app": "사진 용량 줄이기·HEIC 변환",
       "cat": "사진 도구"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:21:49.394Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:21:49.394Z"
+      }
     }
   },
   {
