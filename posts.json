@@ -89,6 +89,18 @@
       "app": "알바 주휴수당·월급 계산기",
       "cat": "급여 계산",
       "design": "A"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T10:51:03.802Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T10:51:03.802Z"
+      }
     }
   },
   {
