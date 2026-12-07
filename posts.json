@@ -586,33 +586,5 @@
       "cat": "사진 도구",
       "design": "A"
     }
-  },
-  {
-    "id": "2026-12-07-daysound-JKjdUP-ha6I",
-    "scheduled_at": "2026-12-07T20:00:00+09:00",
-    "app": "Day & Sound",
-    "type": "플레이리스트",
-    "youtube_id": "JKjdUP-ha6I",
-    "youtube_published": "2026-11-22T02:15:04+00:00",
-    "platforms": [
-      "threads",
-      "instagram"
-    ],
-    "threads_text": "계단을 내려가면 나오는 작은 재즈바, 벽돌 벽에 따뜻한 조명이 비추고 무대 위 악기들이 조용히 연주를 기다려요.\n\n🎧 늦은 밤, 지하 재즈바에서 듣는 음악\nCozy Jazz Bar · Relaxing Lo-fi Jazz\n\n전곡은 유튜브 Day & Sound 채널에서 들을 수 있어요.\nhttps://youtu.be/JKjdUP-ha6I",
-    "instagram_caption": "계단을 내려가면 나오는 작은 재즈바, 벽돌 벽에 따뜻한 조명이 비추고 무대 위 악기들이 조용히 연주를 기다려요.\n\n🎧 늦은 밤, 지하 재즈바에서 듣는 음악\nCozy Jazz Bar · Relaxing Lo-fi Jazz\n\n▶ 유튜브에서 'Day & Sound'를 검색해 전곡을 들어보세요\n\n#재즈바음악 #밤에듣는재즈 #로파이재즈 #공부할때듣는음악 #힐링음악 #가을감성 #가을플리 #DayAndSound",
-    "link": "https://youtu.be/JKjdUP-ha6I",
-    "images": [
-      "2026-12-07-daysound-JKjdUP-ha6I.jpg"
-    ],
-    "card": {
-      "design": "DS",
-      "app": "오늘의 플레이리스트",
-      "cat": "2 Hours",
-      "headline": "늦은 밤, 지하 재즈바에서 듣는 음악",
-      "sub": "Cozy Jazz Bar · Relaxing Lo-fi Jazz",
-      "mood": "계단을 내려가면 나오는 작은 재즈바, 벽돌 벽에 따뜻한 조명이 비추고 무대 위 악기들이 조용히 연주를 기다려요.",
-      "bg": "https://i.ytimg.com/vi/JKjdUP-ha6I/maxresdefault.jpg",
-      "bg2": "https://i.ytimg.com/vi/JKjdUP-ha6I/hqdefault.jpg"
-    }
   }
 ]

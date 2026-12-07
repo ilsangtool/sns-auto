@@ -15,7 +15,9 @@
     display: flex; flex-direction: column;
   }
   .photo { position: relative; height: 760px; flex: none; overflow: hidden; background: #2a2324; }
-  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  /* 유튜브 썸네일(1280×720)은 아래 28%에 제목 글자가 있음 → 위쪽 500px만 보이게 확대해 글자를 피함 */
+  .photo img { position: absolute; top: 0; left: 50%; height: 1094px; width: auto; transform: translateX(-50%); display: block; }
+  .photo img.fb { left: 0; width: 100%; height: 100%; transform: none; object-fit: cover; object-position: 50% 30%; }
   .photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 70%, rgba(0,0,0,.25) 100%); }
   .tag { position: absolute; z-index: 1; top: 56px; left: 72px; right: 72px; display: flex; justify-content: space-between; align-items: center; color: #fff; font-size: 30px; font-weight: 600; }
   .tag b { display: flex; align-items: center; gap: 14px; font-family: var(--serif); font-size: 36px; letter-spacing: .01em; }
@@ -23,7 +25,7 @@
   .tag b i::after { content: ''; margin-left: 4px; border-left: 13px solid #fff; border-top: 8px solid transparent; border-bottom: 8px solid transparent; }
   .tag span { border: 2px solid rgba(255,255,255,.85); border-radius: 999px; padding: 8px 22px; font-size: 26px; }
   .panel { flex: 1; display: flex; flex-direction: column; padding: 0 72px; min-height: 0; }
-  .main { flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0; }
+  .main { flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0; padding-bottom: 24px; }
   .kick { font-size: 28px; color: var(--c); font-weight: 600; margin-bottom: 22px; }
   h1 { font-family: var(--serif); font-size: 76px; font-weight: 600; line-height: 1.16; letter-spacing: -0.02em; text-wrap: balance; }
   .sub { font-size: 32px; color: var(--sub); margin-top: 18px; line-height: 1.4; }
@@ -35,7 +37,7 @@
 </head>
 <body>
   <div class="photo">
-    <img src="{{bg}}" onerror="if(this.dataset.f!=='1'){this.dataset.f='1';this.src='{{bg2}}'}">
+    <img src="{{bg}}" onerror="if(this.dataset.f!=='1'){this.dataset.f='1';this.classList.add('fb');this.src='{{bg2}}'}">
     <div class="tag"><b><i></i>Day &amp; Sound</b><span>{{cat}}</span></div>
   </div>
   <div class="panel">
