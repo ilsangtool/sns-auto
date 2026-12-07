@@ -485,14 +485,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:28:45.281Z"
+        "status": "published",
+        "id": "17963454540283050",
+        "published_at": "2026-12-07T12:28:59.173Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:28:45.281Z"
+        "status": "published",
+        "id": "18649069549030398",
+        "published_at": "2026-12-07T12:29:19.204Z"
       }
     }
   },
@@ -534,6 +534,18 @@
       ],
       "app": "취득세 계산기",
       "cat": "세금 계산"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:29:59.379Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:29:59.379Z"
+      }
     }
   },
   {
