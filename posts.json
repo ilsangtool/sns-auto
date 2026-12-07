@@ -92,14 +92,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T10:51:03.802Z"
+        "status": "published",
+        "id": "18659168074005517",
+        "published_at": "2026-12-07T10:51:14.161Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T10:51:03.802Z"
+        "status": "published",
+        "id": "17994765468063852",
+        "published_at": "2026-12-07T10:51:29.559Z"
       }
     }
   },
