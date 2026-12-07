@@ -329,14 +329,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:25:20.460Z"
+        "status": "published",
+        "id": "18116178428070525",
+        "published_at": "2026-12-07T12:25:34.633Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:25:20.460Z"
+        "status": "published",
+        "id": "18139252045813162",
+        "published_at": "2026-12-07T12:25:50.077Z"
       }
     }
   },
@@ -378,6 +378,18 @@
       ],
       "app": "증여세 계산기",
       "cat": "세금 계산"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:26:31.260Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:26:31.260Z"
+      }
     }
   },
   {
