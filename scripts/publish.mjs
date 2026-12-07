@@ -14,7 +14,9 @@ const CLAIM_PUSH = env.CLAIM_PUSH === 'true';        // 게시 전에 '게시 �
 const IG = {
   token: env.IG_ACCESS_TOKEN,
   user: env.IG_USER_ID || 'me',
-  base: `https://graph.instagram.com/${env.IG_API_VERSION || 'v25.0'}`,
+  // 토큰 종류에 따라 주소가 다름: 인스타 로그인 토큰(IG…) → graph.instagram.com,
+  // 페이스북 로그인·시스템 사용자 토큰(EAA…) → graph.facebook.com
+  base: `https://graph.${/^EAA/.test(env.IG_ACCESS_TOKEN || '') ? 'facebook' : 'instagram'}.com/${env.IG_API_VERSION || 'v25.0'}`,
 };
 const TH = {
   token: env.THREADS_ACCESS_TOKEN,

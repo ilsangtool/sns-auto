@@ -1,6 +1,8 @@
 name: 토큰 자동 갱신
 
-# 장기 토큰은 60일 뒤 만료 → 매월 1일·15일에 갱신해서 Secrets에 다시 저장
+# 매월 1일·15일: 토큰 종류에 맞게 갱신하거나 유효한지만 점검
+# - 인스타 시스템 사용자 토큰(EAA…): 만료 없음 → 유효성만 점검
+# - 인스타 로그인 토큰(IG…), 스레드 장기 토큰: 60일 만료 → 갱신 후 Secrets 교체
 on:
   schedule:
     - cron: '0 0 1,15 * *'
@@ -10,25 +12,43 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - name: 인스타그램 토큰 갱신
+      - name: 인스타그램 토큰
         env:
           OLD: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
-          NEW=$(curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${OLD}" | jq -r '.access_token // empty')
-          [ -n "$NEW" ] || { echo "인스타그램 토큰 갱신 실패 — 토큰을 새로 발급하세요"; exit 1; }
-          echo "::add-mask::$NEW"
-          gh secret set IG_ACCESS_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
-          echo "✅ 인스타그램 토큰 갱신 완료"
+          if [[ "$OLD" == EAA* ]]; then
+            echo "시스템 사용자 토큰 → 만료 없음, 갱신 대신 유효성만 점검"
+            NAME=$(curl -s "https://graph.facebook.com/v25.0/${IG_USER_ID}?fields=username&access_token=${OLD}" | jq -r '.username // empty')
+            [ -n "$NAME" ] || { echo "❌ 인스타 토큰이 유효하지 않습니다 — Meta 개발자 화면에서 재발급 후 IG_ACCESS_TOKEN 교체"; exit 1; }
+            echo "✅ 인스타 토큰 정상 (@$NAME)"
+            exit 0
+          fi
+          NEW=$(curl -s "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${OLD}" | jq -r '.access_token // empty')
+          if [ -n "$NEW" ]; then
+            echo "::add-mask::$NEW"
+            gh secret set IG_ACCESS_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
+            echo "✅ 인스타 토큰 갱신 완료"
+          else
+            NAME=$(curl -s "https://graph.instagram.com/v25.0/me?fields=username&access_token=${OLD}" | jq -r '.username // empty')
+            [ -n "$NAME" ] || { echo "❌ 인스타 토큰 만료·무효 — 재발급 후 IG_ACCESS_TOKEN 교체"; exit 1; }
+            echo "⚠️ 갱신은 실패했지만 현재 토큰은 정상 (@$NAME). 발급 24시간 이내이면 정상 — 다음 회차에 갱신됩니다"
+          fi
 
-      - name: 스레드 토큰 갱신
+      - name: 스레드 토큰
         if: always()
         env:
           OLD: ${{ secrets.THREADS_ACCESS_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
-          NEW=$(curl -sf "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=${OLD}" | jq -r '.access_token // empty')
-          [ -n "$NEW" ] || { echo "스레드 토큰 갱신 실패 — 토큰을 새로 발급하세요"; exit 1; }
-          echo "::add-mask::$NEW"
-          gh secret set THREADS_ACCESS_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
-          echo "✅ 스레드 토큰 갱신 완료"
+          NEW=$(curl -s "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=${OLD}" | jq -r '.access_token // empty')
+          if [ -n "$NEW" ]; then
+            echo "::add-mask::$NEW"
+            gh secret set THREADS_ACCESS_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
+            echo "✅ 스레드 토큰 갱신 완료"
+          else
+            NAME=$(curl -s "https://graph.threads.net/v1.0/me?fields=username&access_token=${OLD}" | jq -r '.username // empty')
+            [ -n "$NAME" ] || { echo "❌ 스레드 토큰 만료·무효 — 재발급(장기 토큰) 후 THREADS_ACCESS_TOKEN 교체"; exit 1; }
+            echo "⚠️ 갱신은 실패했지만 현재 토큰은 정상 (@$NAME). 단기 토큰(1시간)이면 곧 만료되니 장기 토큰으로 교체 필요"
+          fi
