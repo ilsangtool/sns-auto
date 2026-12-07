@@ -433,14 +433,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:27:35.576Z"
+        "status": "published",
+        "id": "18442388647197062",
+        "published_at": "2026-12-07T12:27:49.853Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:27:35.576Z"
+        "status": "published",
+        "id": "17895293118686929",
+        "published_at": "2026-12-07T12:28:05.126Z"
       }
     }
   },
@@ -482,6 +482,18 @@
       ],
       "app": "양도소득세 계산기",
       "cat": "세금 계산"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:28:45.281Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:28:45.281Z"
+      }
     }
   },
   {
