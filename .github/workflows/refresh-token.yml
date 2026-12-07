@@ -20,8 +20,9 @@ jobs:
         run: |
           if [[ "$OLD" == EAA* ]]; then
             echo "시스템 사용자 토큰 → 만료 없음, 갱신 대신 유효성만 점검"
-            NAME=$(curl -s "https://graph.facebook.com/v25.0/${IG_USER_ID}?fields=username&access_token=${OLD}" | jq -r '.username // empty')
-            [ -n "$NAME" ] || { echo "❌ 인스타 토큰이 유효하지 않습니다 — Meta 개발자 화면에서 재발급 후 IG_ACCESS_TOKEN 교체"; exit 1; }
+            RES=$(curl -s "https://graph.facebook.com/v25.0/${IG_USER_ID}?fields=username&access_token=${OLD}")
+            NAME=$(echo "$RES" | jq -r '.username // empty')
+            [ -n "$NAME" ] || { echo "❌ 인스타 토큰 점검 실패: $(echo "$RES" | jq -r '.error.message // "응답 없음"')"; exit 1; }
             echo "✅ 인스타 토큰 정상 (@$NAME)"
             exit 0
           fi
