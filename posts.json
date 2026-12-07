@@ -381,14 +381,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:26:31.260Z"
+        "status": "published",
+        "id": "18121019279093782",
+        "published_at": "2026-12-07T12:26:40.272Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:26:31.260Z"
+        "status": "published",
+        "id": "18398468515228481",
+        "published_at": "2026-12-07T12:26:55.461Z"
       }
     }
   },
@@ -430,6 +430,18 @@
       ],
       "app": "상속세 계산기",
       "cat": "세금 계산"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:27:35.576Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:27:35.576Z"
+      }
     }
   },
   {
