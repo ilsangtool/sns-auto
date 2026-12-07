@@ -745,14 +745,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:34:19.520Z"
+        "status": "published",
+        "id": "18084022838399232",
+        "published_at": "2026-12-07T12:34:33.675Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:34:19.520Z"
+        "status": "published",
+        "id": "18052488356822025",
+        "published_at": "2026-12-07T12:34:50.328Z"
       }
     }
   },
@@ -794,6 +794,18 @@
       ],
       "app": "D-day·전역일·만나이 계산기",
       "cat": "생활 계산"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:35:30.452Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:35:30.452Z"
+      }
     }
   },
   {
