@@ -589,14 +589,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:31:05.629Z"
+        "status": "published",
+        "id": "18154636690480681",
+        "published_at": "2026-12-07T12:31:14.282Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:31:05.629Z"
+        "status": "published",
+        "id": "18152094355583735",
+        "published_at": "2026-12-07T12:31:24.664Z"
       }
     }
   },
@@ -638,6 +638,18 @@
       ],
       "app": "대출 상환·DSR 계산기",
       "cat": "부동산"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:32:04.817Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:32:04.817Z"
+      }
     }
   },
   {
