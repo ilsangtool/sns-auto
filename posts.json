@@ -616,14 +616,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T08:33:44.877Z"
+        "status": "published",
+        "id": "18001384248061856",
+        "published_at": "2026-12-07T08:33:59.451Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T08:33:44.877Z"
+        "status": "published",
+        "id": "18095593265236327",
+        "published_at": "2026-12-07T08:34:12.957Z"
       }
     }
   }
