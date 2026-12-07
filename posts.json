@@ -693,14 +693,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:33:11.973Z"
+        "status": "published",
+        "id": "17958248343301294",
+        "published_at": "2026-12-07T12:33:23.656Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:33:11.973Z"
+        "status": "published",
+        "id": "18092459732291994",
+        "published_at": "2026-12-07T12:33:39.362Z"
       }
     }
   },
@@ -742,6 +742,18 @@
       ],
       "app": "더치페이·모임 정산 계산기",
       "cat": "생활 계산"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:34:19.520Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:34:19.520Z"
+      }
     }
   },
   {
