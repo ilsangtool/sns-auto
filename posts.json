@@ -1005,14 +1005,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:40:06.114Z"
+        "status": "published",
+        "id": "18061422752569853",
+        "published_at": "2026-12-07T12:40:15.613Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:40:06.114Z"
+        "status": "published",
+        "id": "18157579888545782",
+        "published_at": "2026-12-07T12:40:31.617Z"
       }
     }
   },
@@ -1054,6 +1054,18 @@
       ],
       "app": "숏폼 영상 만들기",
       "cat": "영상 도구"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:41:11.804Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:41:11.804Z"
+      }
     }
   },
   {
