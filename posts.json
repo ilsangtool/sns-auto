@@ -641,14 +641,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:32:04.817Z"
+        "status": "published",
+        "id": "18023823923950966",
+        "published_at": "2026-12-07T12:32:14.531Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:32:04.817Z"
+        "status": "published",
+        "id": "17879728881587353",
+        "published_at": "2026-12-07T12:32:31.824Z"
       }
     }
   },
@@ -690,6 +690,18 @@
       ],
       "app": "알바 주휴수당·월급 계산기",
       "cat": "생활 계산"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:33:11.973Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:33:11.973Z"
+      }
     }
   },
   {
