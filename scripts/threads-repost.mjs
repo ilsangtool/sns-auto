@@ -21,6 +21,16 @@ async function call(method, url, params) {
 }
 
 const posts = JSON.parse(await fs.readFile('posts.json', 'utf8'));
+
+// 앞서 삭제 권한이 없어 남아 있던 옛 글부터 정리
+for (const p of posts.filter((x) => x.result?.threads?.old_deleted === false)) {
+  try {
+    await call('DELETE', `${B}/${p.result.threads.old_id}`, { access_token: T });
+    p.result.threads.old_deleted = true;
+    await fs.writeFile('posts.json', JSON.stringify(posts, null, 2) + '\n');
+    console.log(`🧹 ${p.id} 남아 있던 옛 글 삭제`);
+  } catch (e) { console.log(`❌ ${p.id} 옛 글 삭제 실패: ${e.message}`); process.exitCode = 1; process.exit(); }
+}
 const todo = posts.filter((p) => p.result?.threads?.status === 'published' && !p.result.threads.reposted && (p.images || []).length && !p.video).slice(0, LIMIT);
 console.log(`다시 올릴 대상 ${todo.length}개`);
 
