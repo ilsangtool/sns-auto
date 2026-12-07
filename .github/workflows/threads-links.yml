@@ -1,9 +1,14 @@
-name: 스레드 링크 답글 달기
+name: 스레드 링크 정리
 
 # 이미 올라간 스레드 이미지·영상 게시물에 누를 수 있는 '링크 답글'을 단다 (수동 실행)
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        description: 'reply = 링크 답글만 달기 / repost = 본문 링크 줄 없이 다시 올리고 기존 글 삭제'
+        type: choice
+        options: [reply, repost]
+        default: reply
       limit:
         description: '이번에 처리할 최대 개수'
         type: string
@@ -24,12 +29,13 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - name: 링크 답글
-        run: node scripts/threads-link-reply.mjs
+      - name: 실행
+        run: node scripts/${{ inputs.mode == 'repost' && 'threads-repost.mjs' || 'threads-link-reply.mjs' }}
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
           LIMIT: ${{ inputs.limit }}
+          IMAGE_BASE_URL: ${{ vars.IMAGE_BASE_URL }}
       - name: 기록
         if: always()
         run: |
