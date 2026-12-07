@@ -849,14 +849,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:36:36.179Z"
+        "status": "published",
+        "id": "18089971424538407",
+        "published_at": "2026-12-07T12:36:50.893Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:36:36.179Z"
+        "status": "published",
+        "id": "18096183659205044",
+        "published_at": "2026-12-07T12:37:06.230Z"
       }
     }
   },
@@ -898,6 +898,18 @@
       ],
       "app": "환불·교환 규정 고지문 생성기",
       "cat": "매장·쇼핑몰 운영"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:37:46.377Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:37:46.377Z"
+      }
     }
   },
   {
