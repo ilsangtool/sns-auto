@@ -121,14 +121,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:20:49.408Z"
+        "status": "published",
+        "id": "18169874293492040",
+        "published_at": "2026-12-07T12:21:06.462Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:20:49.409Z"
+        "status": "published",
+        "id": "18348379495260540",
+        "published_at": "2026-12-07T12:21:19.559Z"
       }
     }
   },
