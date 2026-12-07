@@ -74,16 +74,13 @@ async function publishContainer(base, user, token, creationId) {
 
 
 // 게시할 때 해당 링크(일상툴 도구 주소, Day & Sound는 유튜브 영상 주소)를 본문에 붙인다
-// - 인스타: 해시태그 줄 앞에 넣음 (캡션 링크는 눌리지 않지만 주소를 보고 찾아갈 수 있게)
+// - 인스타: 넣지 않음 (캡션 링크는 눌리지 않음 → '프로필 링크에서' 안내로 대신)
 // - 스레드: 맨 끝에 넣음 (눌리는 링크). 500자를 넘으면 붙이지 않음
 function withLink(text, link, platform) {
   text = text || '';
   if (!link || text.includes(link)) return text;
   const line = `🔗 ${link}`;
-  if (platform === 'instagram') {
-    const m = text.match(/\n\n(#[^\n]*)\s*$/);
-    return m ? `${text.slice(0, m.index)}\n\n${line}\n\n${m[1]}` : `${text}\n\n${line}`;
-  }
+  if (platform === 'instagram') return text;   // 인스타 캡션 링크는 눌리지 않아 넣지 않음 (프로필 링크로 안내)
   const out = `${text}\n\n${line}`;
   return [...out].length <= 500 ? out : text;
 }
