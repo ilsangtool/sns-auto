@@ -537,14 +537,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:29:59.379Z"
+        "status": "published",
+        "id": "18167735065497914",
+        "published_at": "2026-12-07T12:30:09.550Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:29:59.379Z"
+        "status": "published",
+        "id": "18103665980412467",
+        "published_at": "2026-12-07T12:30:25.471Z"
       }
     }
   },
@@ -586,6 +586,18 @@
       ],
       "app": "재산세·종부세 계산기",
       "cat": "세금 계산"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:31:05.629Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:31:05.629Z"
+      }
     }
   },
   {
