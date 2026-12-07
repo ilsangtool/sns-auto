@@ -839,5 +839,33 @@
       "app": "숏폼 영상 만들기",
       "cat": "영상 도구"
     }
+  },
+  {
+    "id": "2026-12-07-daysound-BnIuMvGQxu8",
+    "scheduled_at": "2026-12-07T21:19:00+09:00",
+    "app": "Day & Sound",
+    "type": "플레이리스트",
+    "youtube_id": "BnIuMvGQxu8",
+    "youtube_published": "2026-11-22T02:14:55+00:00",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "모두가 돌아간 늦은 밤의 도서관, 초록색 스탠드 불빛 아래 펼쳐 둔 책과 조용히 넘어가는 페이지 소리만 남았어요.\n\n🎧 모두가 잠든 밤, 도서관에서 듣는 재즈\nMidnight Library Jazz · Study & Relax\n\n전곡은 유튜브 Day & Sound 채널에서 들을 수 있어요.\nhttps://youtu.be/BnIuMvGQxu8",
+    "instagram_caption": "모두가 돌아간 늦은 밤의 도서관, 초록색 스탠드 불빛 아래 펼쳐 둔 책과 조용히 넘어가는 페이지 소리만 남았어요.\n\n🎧 모두가 잠든 밤, 도서관에서 듣는 재즈\nMidnight Library Jazz · Study & Relax\n\n▶ 유튜브에서 'Day & Sound'를 검색해 전곡을 들어보세요\n\n#공부할때듣는음악 #집중잘되는음악 #로파이재즈 #가을감성 #가을플리 #카페음악 #감성플리 #DayAndSound",
+    "link": "https://youtu.be/BnIuMvGQxu8",
+    "images": [
+      "2026-12-07-daysound-BnIuMvGQxu8.jpg"
+    ],
+    "card": {
+      "design": "DS",
+      "app": "오늘의 플레이리스트",
+      "cat": "25 Min",
+      "headline": "모두가 잠든 밤, 도서관에서 듣는 재즈",
+      "sub": "Midnight Library Jazz · Study & Relax",
+      "mood": "모두가 돌아간 늦은 밤의 도서관, 초록색 스탠드 불빛 아래 펼쳐 둔 책과 조용히 넘어가는 페이지 소리만 남았어요.",
+      "bg": "https://i.ytimg.com/vi/BnIuMvGQxu8/maxresdefault.jpg",
+      "bg2": "https://i.ytimg.com/vi/BnIuMvGQxu8/hqdefault.jpg"
+    }
   }
 ]
