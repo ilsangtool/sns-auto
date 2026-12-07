@@ -2,6 +2,7 @@
 // posts.json에서 게시 시각이 지난 글을 골라 두 플랫폼에 올리고 결과를 다시 기록한다.
 
 import fs from 'node:fs/promises';
+import { linkReply, labelFor } from './threads-link-reply.mjs';
 import { execFileSync } from 'node:child_process';
 
 const env = process.env;
@@ -132,7 +133,8 @@ async function publishInstagram(post, st) {
 // ───────── 스레드 ─────────
 async function publishThreads(post, st) {
   if (!TH.token) throw new Error('THREADS_ACCESS_TOKEN 없음');
-  const text = withLink(post.threads_text, post.link, 'threads');
+  const media = (post.images || []).length > 0 || !!post.video;
+  const text = media ? (post.threads_text || '') : withLink(post.threads_text, post.link, 'threads');   // 이미지·영상 글 링크는 답글로
   if ([...text].length > 500) throw new Error(`스레드 본문이 500자를 넘습니다 (${[...text].length}자)`);
   const images = post.images || [];
   const t = TH.token;
@@ -159,6 +161,10 @@ async function publishThreads(post, st) {
   await waitReady(TH.base, t, containerId, 'status', post.video ? 60 : 20);
   st.sent = true;
   const { id } = await call('POST', `${TH.base}/${TH.user}/threads_publish`, { creation_id: containerId, access_token: t });
+  if (media && post.link) {   // 누를 수 있는 링크 답글 (실패해도 본 게시물은 성공으로 둠)
+    try { await sleep(3000); post.threads_link_reply = await linkReply(id, post.link, labelFor(post)); }
+    catch (e) { console.log(`   (링크 답글 실패: ${e.message})`); }
+  }
   return id;
 }
 

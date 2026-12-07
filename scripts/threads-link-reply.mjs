@@ -34,7 +34,7 @@ export const labelFor = (p) => (p.youtube_id ? '🎧 유튜브에서 전곡 듣�
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const posts = JSON.parse(await fs.readFile('posts.json', 'utf8'));
-  const todo = posts.filter((p) => p.link && p.result?.threads?.status === 'published' && p.result.threads.id && !p.result.threads.link_reply
+  const todo = posts.filter((p) => p.link && p.result?.threads?.status === 'published' && p.result.threads.id && !p.result.threads.link_reply && !p.threads_link_reply
     && ((p.images || []).length || p.video)).slice(0, LIMIT);
   console.log(`링크 답글 대상 ${todo.length}개`);
   let fail = false;
