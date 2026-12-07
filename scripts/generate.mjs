@@ -180,7 +180,7 @@ if (problems.length) throw new Error('3회 시도 후에도 형식이 맞지 않
 
 // ───────── 4. posts.json에 추가 ─────────
 // 카드 디자인은 글마다 하나만: 지금까지 만든 카드 수를 이어 세어 A·B를 번갈아 쓴다
-let cardNo = posts.filter((p) => p.card).length;
+let cardNo = posts.filter((p) => p.card && p.card.design !== 'DS').length;   // Day & Sound 카드는 A·B 순번에서 제외
 const newPosts = slots.map((slot, i) => {
   const it = items.find((x) => x.index === i);
   const post = {

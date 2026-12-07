@@ -1,5 +1,5 @@
 // posts.json의 card 문구로 1080×1350 JPG 카드 이미지를 만든다 (이미 있으면 건너뜀)
-// 디자인은 글마다 하나만 쓴다: card.design 'A'(에디토리얼) 또는 'B'(버건디 색면)
+// 디자인은 글마다 하나만 쓴다: card.design 'A'(에디토리얼) 또는 'B'(버건디 색면), 'DS'(Day & Sound)
 
 import fs from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -10,6 +10,7 @@ const posts = JSON.parse(await fs.readFile('posts.json', 'utf8'));
 const TEMPLATES = {
   A: await fs.readFile('templates/card-a.html', 'utf8'),
   B: await fs.readFile('templates/card-b.html', 'utf8'),
+  DS: await fs.readFile('templates/card-ds.html', 'utf8'),   // Day & Sound 플레이리스트
 };
 const OUT = 'images';
 
@@ -31,6 +32,9 @@ for (const p of todo) {
     .replaceAll('{{cta}}', esc(config.card_cta || '프로필 링크에서 무료로 써보세요'))
     .replaceAll('{{cta_sub}}', esc(config.card_cta_sub || '→'))
     .replaceAll('{{app}}', esc(c.app || p.app))
+    .replaceAll('{{bg}}', esc(c.bg || ''))
+    .replaceAll('{{bg2}}', esc(c.bg2 || c.bg || ''))
+    .replaceAll('{{mood}}', esc(c.mood || ''))
     .replaceAll('{{headline}}', esc(c.headline))
     .replaceAll('{{sub}}', esc(c.sub))
     .replaceAll('{{points}}', (c.points || []).map((t, i) => `<li><em>0${i + 1}</em><span>${esc(t)}</span></li>`).join(''));

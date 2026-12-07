@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- 카드 DS: Day & Sound 플레이리스트 (일상툴 카드 A와 같은 색·서체 체계) · 1080×1350 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; }
+  body {
+    --c: #6d1f2c; --bg: #faf7f1; --ink: #2a2324; --sub: #6b605c; --line: #d6cabd;
+    --serif: "Noto Serif KR", "Noto Serif CJK KR", serif;
+    font-family: "Pretendard", "Noto Sans CJK KR", sans-serif;
+    background: var(--bg); color: var(--ink); word-break: keep-all; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .photo { position: relative; height: 760px; flex: none; overflow: hidden; background: #2a2324; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 70%, rgba(0,0,0,.25) 100%); }
+  .tag { position: absolute; z-index: 1; top: 56px; left: 72px; right: 72px; display: flex; justify-content: space-between; align-items: center; color: #fff; font-size: 30px; font-weight: 600; }
+  .tag b { display: flex; align-items: center; gap: 14px; font-family: var(--serif); font-size: 36px; letter-spacing: .01em; }
+  .tag b i { width: 40px; height: 40px; border-radius: 50%; background: var(--c); display: grid; place-items: center; }
+  .tag b i::after { content: ''; margin-left: 4px; border-left: 13px solid #fff; border-top: 8px solid transparent; border-bottom: 8px solid transparent; }
+  .tag span { border: 2px solid rgba(255,255,255,.85); border-radius: 999px; padding: 8px 22px; font-size: 26px; }
+  .panel { flex: 1; display: flex; flex-direction: column; padding: 0 72px; min-height: 0; }
+  .main { flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0; }
+  .kick { font-size: 28px; color: var(--c); font-weight: 600; margin-bottom: 22px; }
+  h1 { font-family: var(--serif); font-size: 76px; font-weight: 600; line-height: 1.16; letter-spacing: -0.02em; text-wrap: balance; }
+  .sub { font-size: 32px; color: var(--sub); margin-top: 18px; line-height: 1.4; }
+  .mood { font-size: 32px; margin-top: 26px; padding-top: 24px; border-top: 1px solid var(--line); line-height: 1.5; text-wrap: balance; }
+  .cta { display: flex; justify-content: space-between; align-items: center; padding: 30px 0 48px; border-top: 2px solid var(--ink); font-size: 32px; font-weight: 600; }
+  .cta u { text-decoration: none; border-bottom: 3px solid var(--c); color: var(--c); padding-bottom: 4px; }
+  .cta span { font-size: 28px; color: var(--sub); font-weight: 500; }
+</style>
+</head>
+<body>
+  <div class="photo">
+    <img src="{{bg}}" onerror="if(this.dataset.f!=='1'){this.dataset.f='1';this.src='{{bg2}}'}">
+    <div class="tag"><b><i></i>Day &amp; Sound</b><span>{{cat}}</span></div>
+  </div>
+  <div class="panel">
+    <div class="main">
+      <div class="kick">{{app}}</div>
+      <h1>{{headline}}</h1>
+      <p class="sub">{{sub}}</p>
+      <p class="mood">{{mood}}</p>
+    </div>
+    <div class="cta"><u>유튜브에서 전곡 듣기</u><span>by {{brand}}</span></div>
+  </div>
+</body>
+</html>
