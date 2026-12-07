@@ -797,14 +797,14 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:35:30.452Z"
+        "status": "published",
+        "id": "18113310614216541",
+        "published_at": "2026-12-07T12:35:39.874Z"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-07T12:35:30.452Z"
+        "status": "published",
+        "id": "18099547745678917",
+        "published_at": "2026-12-07T12:35:56.018Z"
       }
     }
   },
@@ -846,6 +846,18 @@
       ],
       "app": "리뷰 운영정책 고지문 생성기",
       "cat": "매장·쇼핑몰 운영"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:36:36.179Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-07T12:36:36.179Z"
+      }
     }
   },
   {
