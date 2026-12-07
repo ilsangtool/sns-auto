@@ -3,7 +3,7 @@
   "model": "claude-sonnet-5-5",
   "auto_approve": true,
   "card_cta": "프로필 링크에서 무료로 써보세요",
-  "card_cta_sub": "일상툴 →",
+  "card_cta_sub": "일상툴",
   "daysound": { "enabled": true, "handle": "@Mellow_rm", "time": "now", "max_age_days": 30 },
   "slots": [
     { "day": "월", "time": "12:30", "image": true, "type": "공감형" },

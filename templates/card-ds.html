@@ -2,52 +2,65 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<!-- 카드 DS: Day & Sound 플레이리스트 (일상툴 카드 A와 같은 색·서체 체계) · 1080×1350 -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<!-- 카드 DS: Day & Sound · 음반 슬리브 + 재생 화면 콘셉트 · 1080×1350
+     배경은 영상 이미지를 흐리게 깔아 영상마다 색이 달라지고, 가운데 앨범 아트는 썸네일 위쪽(글자 없는 부분)만 정사각으로 잘라 씀 -->
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1080px; height: 1350px; }
-  body {
-    --c: #6d1f2c; --bg: #faf7f1; --ink: #2a2324; --sub: #6b605c; --line: #d6cabd;
-    --serif: "Noto Serif KR", "Noto Serif CJK KR", serif;
-    font-family: "Pretendard", "Noto Sans CJK KR", sans-serif;
-    background: var(--bg); color: var(--ink); word-break: keep-all; overflow: hidden;
-    display: flex; flex-direction: column;
-  }
-  .photo { position: relative; height: 760px; flex: none; overflow: hidden; background: #2a2324; }
-  /* 유튜브 썸네일(1280×720)은 아래 28%에 제목 글자가 있음 → 위쪽 500px만 보이게 확대해 글자를 피함 */
-  .photo img { position: absolute; top: 0; left: 50%; height: 1094px; width: auto; transform: translateX(-50%); display: block; }
-  .photo img.fb { left: 0; width: 100%; height: 100%; transform: none; object-fit: cover; object-position: 50% 30%; }
-  .photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 70%, rgba(0,0,0,.25) 100%); }
-  .tag { position: absolute; z-index: 1; top: 56px; left: 72px; right: 72px; display: flex; justify-content: space-between; align-items: center; color: #fff; font-size: 30px; font-weight: 600; }
-  .tag b { display: flex; align-items: center; gap: 14px; font-family: var(--serif); font-size: 36px; letter-spacing: .01em; }
-  .tag b i { width: 40px; height: 40px; border-radius: 50%; background: var(--c); display: grid; place-items: center; }
-  .tag b i::after { content: ''; margin-left: 4px; border-left: 13px solid #fff; border-top: 8px solid transparent; border-bottom: 8px solid transparent; }
-  .tag span { border: 2px solid rgba(255,255,255,.85); border-radius: 999px; padding: 8px 22px; font-size: 26px; }
-  .panel { flex: 1; display: flex; flex-direction: column; padding: 0 72px; min-height: 0; }
-  .main { flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0; padding-bottom: 24px; }
-  .kick { font-size: 28px; color: var(--c); font-weight: 600; margin-bottom: 22px; }
-  h1 { font-family: var(--serif); font-size: 76px; font-weight: 600; line-height: 1.16; letter-spacing: -0.02em; text-wrap: balance; }
-  .sub { font-size: 32px; color: var(--sub); margin-top: 18px; line-height: 1.4; }
-  .mood { font-size: 32px; margin-top: 26px; padding-top: 24px; border-top: 1px solid var(--line); line-height: 1.5; text-wrap: balance; }
-  .cta { display: flex; justify-content: space-between; align-items: center; padding: 30px 0 48px; border-top: 2px solid var(--ink); font-size: 32px; font-weight: 600; }
-  .cta u { text-decoration: none; border-bottom: 3px solid var(--c); color: var(--c); padding-bottom: 4px; }
-  .cta span { font-size: 28px; color: var(--sub); font-weight: 500; }
+  body { position: relative; overflow: hidden; background: #1a1a1a; color: #fff; word-break: keep-all;
+         font-family: "Noto Sans CJK KR", "Pretendard", sans-serif; }
+  .bd { position: absolute; inset: -80px; background: center/cover no-repeat; filter: blur(60px) saturate(1.25) brightness(.55); transform: scale(1.1); }
+  .veil { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.05) 40%, rgba(0,0,0,.45)); }
+  .wrap { position: relative; height: 100%; padding: 76px 110px 0; display: flex; flex-direction: column; }
+  .brand { font-family: "Noto Serif CJK KR", "Noto Serif KR", serif; font-size: 34px; font-weight: 600; letter-spacing: .01em; opacity: .92; text-align: center; }
+  .art { width: 640px; height: 640px; margin: 56px auto 0; border-radius: 10px; overflow: hidden; position: relative;
+         box-shadow: 0 40px 80px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.06); flex: none; background: #222; }
+  /* 썸네일 1280×720 중 위쪽 500px(제목 글자 위)만 정사각으로: 높이 640/500배 확대, 가운데 정렬 */
+  .art img { position: absolute; top: 0; left: 50%; height: 922px; transform: translateX(-50%); }
+  .art img.fb { top: 0; left: 0; width: 100%; height: 100%; transform: none; object-fit: cover; object-position: 50% 30%; }
+  .main { flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0; text-align: center; }
+  h1 { font-family: "Noto Serif CJK KR", "Noto Serif KR", serif; font-size: 56px; font-weight: 600; line-height: 1.25; letter-spacing: -0.02em; text-wrap: balance; }
+  .sub { font-size: 26px; opacity: .7; margin-top: 14px; letter-spacing: .01em; }
+  .player { padding-bottom: 64px; }
+  .bar { height: 4px; border-radius: 2px; background: rgba(255,255,255,.25); position: relative; }
+  .bar i { position: absolute; left: 0; top: 0; bottom: 0; width: 34%; background: #fff; border-radius: 2px; }
+  .bar i::after { content: ''; position: absolute; right: -9px; top: -7px; width: 18px; height: 18px; border-radius: 50%; background: #fff; }
+  .time { display: flex; justify-content: space-between; margin-top: 16px; font-size: 22px; opacity: .65; font-variant-numeric: tabular-nums; }
+  .ctrl { display: flex; justify-content: center; align-items: center; gap: 72px; margin-top: 8px; }
+  .ctrl svg { width: 34px; height: 34px; fill: #fff; opacity: .85; }
+  .ctrl .play { width: 92px; height: 92px; border-radius: 50%; background: #fff; display: grid; place-items: center; }
+  .ctrl .play svg { width: 36px; height: 36px; fill: #1a1a1a; opacity: 1; margin-left: 6px; }
 </style>
 </head>
 <body>
-  <div class="photo">
-    <img src="{{bg}}" onerror="if(this.dataset.f!=='1'){this.dataset.f='1';this.classList.add('fb');this.src='{{bg2}}'}">
-    <div class="tag"><b><i></i>Day &amp; Sound</b><span>{{cat}}</span></div>
-  </div>
-  <div class="panel">
+  <div class="bd" id="bd"></div><div class="veil"></div>
+  <div class="wrap">
+    <div class="brand">Day &amp; Sound</div>
+    <div class="art"><img id="art" src="{{bg}}" onerror="if(this.dataset.f!=='1'){this.dataset.f='1';this.classList.add('fb');this.src='{{bg2}}';document.getElementById('bd').style.backgroundImage='url(&quot;{{bg2}}&quot;)'}"></div>
     <div class="main">
-      <div class="kick">{{app}}</div>
       <h1>{{headline}}</h1>
       <p class="sub">{{sub}}</p>
-      <p class="mood">{{mood}}</p>
     </div>
-    <div class="cta"><u>유튜브에서 전곡 듣기</u><span>by {{brand}}</span></div>
+    <div class="player">
+      <div class="bar"><i></i></div>
+      <div class="time"><span id="t0"></span><span id="t1">{{cat}}</span></div>
+      <div class="ctrl">
+        <svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg>
+        <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
+        <svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5l11 7-11 7z"/></svg>
+      </div>
+    </div>
   </div>
+<script>
+  document.getElementById('bd').style.backgroundImage = 'url("{{bg}}")';
+  // 재생 시간 표시: "2 Hours"·"2시간" → 2:00:00, "25 Min"·"25분" → 25:00 (영상 길이는 제목에 적힌 실제 값)
+  const raw = document.getElementById('t1').textContent;
+  const h = raw.match(/(\d+)\s*(?:시간|hours?)/i), m = raw.match(/(\d+)\s*(?:분|min)/i);
+  const tot = (h ? +h[1] * 60 : 0) + (m ? +m[1] : 0);
+  const fmt = (min) => { const s = Math.round(min * 60), H = Math.floor(s / 3600), M = Math.floor(s % 3600 / 60), S = s % 60;
+    return H ? `${H}:${String(M).padStart(2, '0')}:${String(S).padStart(2, '0')}` : `${M}:${String(S).padStart(2, '0')}`; };
+  if (tot) { document.getElementById('t1').textContent = fmt(tot); document.getElementById('t0').textContent = fmt(tot * .34); }
+  else { document.getElementById('t1').textContent = ''; }
+</script>
 </body>
 </html>

@@ -2,14 +2,14 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<!-- 릴스: 버건디 색면(B) · 1080×1920 · render(t)로 프레임 단위 렌더링 -->
+<!-- 릴스: 짙은 숲색 + 노랑 스티커 (일상툴 카드와 같은 체계) · 1080×1920 · render(t)로 프레임 단위 렌더링 -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1080px; height: 1920px; }
   body {
-    --c: #6d1f2c; --bg: #faf7f1;
-    --serif: "Noto Serif KR", "Noto Serif CJK KR", serif;
+    --c: #0f3d33; --bg: #ffffff; --sun: #ffd23f;
+    --serif: "Pretendard", "Noto Sans CJK KR", sans-serif;
     font-family: "Pretendard", "Noto Sans CJK KR", sans-serif;
     background: var(--c); color: var(--bg); word-break: keep-all; position: relative; overflow: hidden;
   }
@@ -18,30 +18,30 @@
 
   /* 위쪽 약 220px은 인스타 상단 표시, 아래쪽 약 400px은 캡션이 덮으므로 그 사이에 배치 */
   .top { position: absolute; left: 96px; right: 96px; top: 240px; display: flex; justify-content: space-between; align-items: center; font-size: 32px; }
-  .top b { font-family: var(--serif); font-size: 40px; font-weight: 700; display: flex; gap: 14px; align-items: center; }
+  .top b { font-size: 42px; font-weight: 800; letter-spacing: -0.02em; display: flex; gap: 14px; align-items: center; }
   .top span { opacity: .85; max-width: 560px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .prog { position: absolute; left: 96px; right: 96px; top: 330px; height: 6px; background: rgba(250,247,241,.25); }
-  .prog i { display: block; height: 100%; width: 0; background: var(--bg); }
+  .prog { position: absolute; left: 96px; right: 96px; top: 330px; height: 8px; border-radius: 4px; overflow: hidden; background: rgba(255,255,255,.18); }
+  .prog i { display: block; height: 100%; width: 0; background: var(--sun); }
 
   .scene { position: absolute; left: 96px; right: 96px; top: 420px; bottom: 640px;
            display: flex; flex-direction: column; justify-content: center; opacity: 0; }
   .anim { will-change: transform, opacity; }
-  .kick { align-self: flex-start; font-size: 32px; border: 2px solid rgba(250,247,241,.6); padding: 10px 24px; margin-bottom: 48px; }
-  .hook { font-family: var(--serif); font-size: 120px; font-weight: 600; line-height: 1.2; letter-spacing: -0.03em; }
-  .num { font-family: var(--serif); font-size: 200px; line-height: 1; color: rgba(250,247,241,.38); font-weight: 700; }
-  .stitle { font-family: var(--serif); font-size: 104px; font-weight: 600; line-height: 1.22; letter-spacing: -0.03em; margin-top: 24px; }
-  .sdesc { font-size: 50px; color: rgba(250,247,241,.86); margin-top: 36px; line-height: 1.45; }
-  .outro { font-family: var(--serif); font-size: 104px; font-weight: 600; line-height: 1.24; letter-spacing: -0.03em; }
-  .free { align-self: flex-start; margin-top: 56px; font-size: 42px; font-weight: 600; border: 2px solid var(--bg); padding: 18px 36px; }
+  .kick { align-self: flex-start; font-size: 34px; font-weight: 800; background: var(--sun); color: var(--c); padding: 14px 28px; border-radius: 16px; transform: rotate(-3deg); margin-bottom: 56px; }
+  .hook { font-size: 124px; font-weight: 800; line-height: 1.12; letter-spacing: -0.045em; }
+  .num { font-size: 180px; line-height: 1; color: var(--sun); font-weight: 800; letter-spacing: -0.05em; }
+  .stitle { font-size: 108px; font-weight: 800; line-height: 1.14; letter-spacing: -0.045em; margin-top: 28px; }
+  .sdesc { font-size: 50px; color: rgba(255,255,255,.78); margin-top: 36px; line-height: 1.45; }
+  .outro { font-size: 108px; font-weight: 800; line-height: 1.14; letter-spacing: -0.045em; }
+  .free { align-self: flex-start; margin-top: 56px; font-size: 42px; font-weight: 800; background: var(--sun); color: var(--c); padding: 20px 38px; border-radius: 18px; transform: rotate(-3deg); }
 
-  .cta { position: absolute; left: 0; right: 0; bottom: 440px; height: 150px; padding: 0 96px; background: var(--bg); color: var(--c);
+  .cta { position: absolute; left: 0; right: 0; bottom: 440px; height: 150px; padding: 0 96px; background: var(--sun); color: var(--c);
          display: flex; align-items: center; justify-content: space-between; font-size: 44px; font-weight: 700; }
-  .cta span { font-family: var(--serif); font-weight: 600; font-size: 38px; }
+  .cta span { font-weight: 700; font-size: 36px; }
 </style>
 </head>
 <body>
   <div class="top">
-    <b><svg class="mk" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M9 10h14M9 16h14M9 22h9" stroke="#6d1f2c" stroke-width="2.6" stroke-linecap="round"/></svg>{{brand}}</b>
+    <b><svg class="mk" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11" fill="none" stroke="#ffd23f" stroke-width="7"/></svg>{{brand}}</b>
     <span>{{cat}}</span>
   </div>
   <div class="prog"><i id="prog"></i></div>
