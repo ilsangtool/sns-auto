@@ -39,27 +39,21 @@
   .lede { margin-top: 20px; font-size: 22px; font-weight: 700; line-height: 1.4; letter-spacing: -0.02em; text-wrap: balance; }
   .lede span { color: var(--ink-3); font-weight: 500; }
 
-  /* 지금 재생 중: 슬리브에서 반쯤 나온 레코드 */
+  /* 지금 재생 중: 유튜브 썸네일을 원래 비율 그대로 */
   .now { display: block; margin-top: 24px; background: #151816; color: #eef0ec; border-radius: 16px; padding: 20px; position: relative; overflow: hidden; }
   .deck { display: block; }
-  .vis { position: relative; height: 152px; }
-  .sleeve { position: absolute; left: 0; top: 0; width: 152px; height: 152px; border-radius: 6px; overflow: hidden; background: #2a2d2a; z-index: 2;
-            box-shadow: 0 12px 24px rgba(0, 0, 0, .35); }
-  /* 썸네일(16:9) 아래쪽에는 영상 제목 글자가 있어 위쪽 70%만 정사각으로 보여 줌 */
-  .sleeve img { position: absolute; top: 0; left: 50%; height: 144%; transform: translateX(-50%); }
-  .disc { position: absolute; left: 72px; top: 4px; width: 144px; height: 144px; border-radius: 50%; z-index: 1;
-          background: repeating-radial-gradient(circle, #111 0 1.5px, #1c1c1c 1.5px 3px); box-shadow: 0 8px 20px rgba(0, 0, 0, .4); transition: transform .6s var(--ease); }
-  .disc::before { content: ''; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 210deg, transparent 0 20%, rgba(255,255,255,.07) 26%, transparent 32% 70%, rgba(255,255,255,.05) 76%, transparent 82%); }
-  .disc::after { content: ''; position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%;
-                 background: radial-gradient(circle, #151816 0 3px, var(--label) 3.5px); }
-  .now:hover .disc { transform: translateX(16px) rotate(24deg); }
+  .vis { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #2a2d2a; }
+  .vis img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s var(--ease); }
+  .deck:hover .vis img { transform: scale(1.02); }
   .meta { margin-top: 20px; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
-  .meta small { font-size: 12px; color: #9aa29c; }
+  .meta small { font-size: 12px; color: #9aa29c; display: flex; align-items: center; gap: 6px; }
+  .rec { width: 12px; height: 12px; border-radius: 50%; background: radial-gradient(circle, #151816 0 1px, var(--label) 1.5px 3px, #3a3d3a 3.5px); flex: none; }
   .meta b { display: block; font-size: 17px; font-weight: 600; line-height: 1.4; margin-top: 4px; text-wrap: balance; }
   .play { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px 0 12px; border-radius: 18px;
           background: #eef0ec; color: #151816; font-size: 13px; font-weight: 600; transition: background-color .15s var(--ease); }
   .play svg { width: 14px; height: 14px; }
-  .now:hover .play { background: #ffffff; }
+  .deck:hover .play { background: #ffffff; }
+  [hidden] { display: none !important; }
   .past { margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(238, 240, 236, .1); display: grid; gap: 4px; }
   .past a { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: #b9c0ba; padding: 4px 0; }
   .past a span:last-child { color: #7f877f; flex: none; }
@@ -105,9 +99,9 @@
 
   <div class="now">
     <a class="deck" id="now" href="https://www.youtube.com/@Mellow_rm" target="_blank" rel="noopener">
-      <div class="vis"><div class="disc" aria-hidden="true"></div><div class="sleeve"><img id="art" alt=""></div></div>
+      <div class="vis"><img id="art" alt=""></div>
       <div class="meta">
-        <div><small>Day &amp; Sound 최신 플레이리스트</small><b id="ttl">유튜브 채널에서 듣기</b></div>
+        <div><small><i class="rec" aria-hidden="true"></i>Day &amp; Sound 최신 플레이리스트</small><b id="ttl">유튜브 채널에서 듣기</b></div>
         <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg>듣기</span>
       </div>
     </a>
