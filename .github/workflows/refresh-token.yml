@@ -5,7 +5,7 @@ name: 토큰 자동 갱신
 # - 인스타 로그인 토큰(IG…), 스레드 장기 토큰: 60일 만료 → 갱신 후 Secrets 교체
 on:
   schedule:
-    - cron: '0 0 1,15 * *'
+    - cron: '0 0 1,8,15,22 * *'   # 예약 누락 대비 주 1회
   workflow_dispatch:
 
 jobs:

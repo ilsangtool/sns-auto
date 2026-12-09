@@ -19,13 +19,8 @@ const now = kstNow();
 const today = now.toISOString().slice(0, 10);
 const month = today.slice(0, 7);
 const m = Number(today.slice(5, 7));
-// 게시 시각: 오늘 12:30 (이미 지났으면 1시간 뒤)
-const at = (() => {
-  const noon = `${today}T12:30:00+09:00`;
-  if (Date.parse(noon) > Date.now() + 20 * 60e3) return noon;
-  const t = new Date(Date.now() + 9 * 3600e3 + 60 * 60e3);
-  return `${t.toISOString().slice(0, 16)}:00+09:00`;
-})();
+// 게시 시각: 지금 (카드 배포 직후 바로 게시 실행 — 예약 실행 지연에 기대지 않음)
+const at = `${now.toISOString().slice(0, 16)}:00+09:00`;
 
 const tools = await fetchHome();
 const bySlug = Object.fromEntries(tools.map((t) => [t.slug, t]));
