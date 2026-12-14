@@ -1171,6 +1171,18 @@
       ],
       "app": "더치페이·모임 정산 계산기",
       "cat": "생활 계산"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-14T13:51:35.277Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-14T13:51:35.277Z"
+      }
     }
   }
 ]
