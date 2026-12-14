@@ -1132,5 +1132,45 @@
         "published_at": "2026-12-07T12:42:48.080Z"
       }
     }
+  },
+  {
+    "id": "2026-12-14-dutch-pay-special",
+    "scheduled_at": "2026-12-14T22:50:00+09:00",
+    "app": "더치페이·모임 정산 계산기",
+    "tool": "dutch-pay",
+    "type": "special",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "송년회 시즌이에요. 1차는 내가, 2차는 다른 사람이 계산했다면 정산이 꼬이기 쉬워요.\n\n결제자가 달라도 누가 누구에게 얼마 보내면 되는지, 송금 횟수를 최소로 정리해 주는 더치페이 계산기로 끝내 보세요.",
+    "threads_topic": "모임",
+    "instagram_caption": "송년회 정산, 총무만 고생하지 마세요 🥂\n\n✔ 1차·2차 결제자가 달라도 OK\n✔ 송금 횟수 최소로 정리\n\n👉 프로필 링크에서 무료로 써보세요\n\n#송년회 #모임정산 #더치페이 #총무 #연말모임",
+    "link": "https://ilsangtool.github.io/tools/dutch-pay/",
+    "images": [
+      "2026-12-14-dutch-pay-special.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L1",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#f2e6e9",
+        "ink": "#3b1f2b",
+        "acc": "#c25b78"
+      },
+      "fig": "N빵",
+      "figl": "송년회 정산",
+      "headline": "송년회 정산, 총무만 고생하지 마세요",
+      "sub": "1차·2차 결제자가 달라도 한 번에",
+      "points": [
+        "참석자 입력",
+        "결제 내역 입력",
+        "최소 송금 정리"
+      ],
+      "app": "더치페이·모임 정산 계산기",
+      "cat": "생활 계산"
+    }
   }
 ]
