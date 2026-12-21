@@ -1212,6 +1212,18 @@
       "mood": "반짝이는 트리 불빛이 방 안을 채우는 크리스마스 이브, 창밖에는 눈이 내리고 벽난로 앞은 포근한 온기로 가득해요.",
       "bg": "https://i.ytimg.com/vi/zJRex_o34Bk/maxresdefault.jpg",
       "bg2": "https://i.ytimg.com/vi/zJRex_o34Bk/hqdefault.jpg"
+    },
+    "result": {
+      "threads": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-21T02:41:18.300Z"
+      },
+      "instagram": {
+        "status": "publishing",
+        "attempts": 0,
+        "started_at": "2026-12-21T02:41:18.300Z"
+      }
     }
   }
 ]
