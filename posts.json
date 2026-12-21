@@ -1185,5 +1185,33 @@
       }
     },
     "threads_link_reply": "18086288114362433"
+  },
+  {
+    "id": "2026-12-21-daysound-zJRex_o34Bk",
+    "scheduled_at": "2026-12-21T11:40:00+09:00",
+    "app": "Day & Sound",
+    "type": "플레이리스트",
+    "youtube_id": "zJRex_o34Bk",
+    "youtube_published": "2026-12-20T23:23:05+00:00",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "반짝이는 트리 불빛이 방 안을 채우는 크리스마스 이브, 창밖에는 눈이 내리고 벽난로 앞은 포근한 온기로 가득해요.\n\n🎧 피아노 트리오 플레이리스트\n크리스마스 음악 · 겨울 카페음악 · Christmas Eve 38분\n\n전곡은 유튜브 Day & Sound 채널에서 들을 수 있어요.\nhttps://youtu.be/zJRex_o34Bk",
+    "instagram_caption": "반짝이는 트리 불빛이 방 안을 채우는 크리스마스 이브, 창밖에는 눈이 내리고 벽난로 앞은 포근한 온기로 가득해요.\n\n🎧 피아노 트리오 플레이리스트\n크리스마스 음악 · 겨울 카페음악 · Christmas Eve 38분\n\n▶ 유튜브에서 'Day & Sound'를 검색해 전곡을 들어보세요\n\n#크리스마스음악 #겨울카페음악 #카페음악 #재즈피아노 #공부할때듣는음악 #겨울음악 #겨울감성 #DayAndSound",
+    "link": "https://youtu.be/zJRex_o34Bk",
+    "images": [
+      "2026-12-21-daysound-zJRex_o34Bk.jpg"
+    ],
+    "card": {
+      "design": "DS",
+      "app": "오늘의 플레이리스트",
+      "cat": "38분",
+      "headline": "피아노 트리오 플레이리스트",
+      "sub": "크리스마스 음악 · 겨울 카페음악 · Christmas Eve 38분",
+      "mood": "반짝이는 트리 불빛이 방 안을 채우는 크리스마스 이브, 창밖에는 눈이 내리고 벽난로 앞은 포근한 온기로 가득해요.",
+      "bg": "https://i.ytimg.com/vi/zJRex_o34Bk/maxresdefault.jpg",
+      "bg2": "https://i.ytimg.com/vi/zJRex_o34Bk/hqdefault.jpg"
+    }
   }
 ]
