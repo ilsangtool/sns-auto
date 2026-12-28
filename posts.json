@@ -1226,5 +1226,45 @@
       }
     },
     "threads_link_reply": "17998015830097782"
+  },
+  {
+    "id": "2026-12-28-weekly-pay-special",
+    "scheduled_at": "2026-12-28T14:58:00+09:00",
+    "app": "알바 주휴수당·월급 계산기",
+    "tool": "weekly-pay",
+    "type": "special",
+    "platforms": [
+      "threads",
+      "instagram"
+    ],
+    "threads_text": "1월 1일부터 최저시급이 10,700원으로 바뀌어요. (2026년 10,320원)\n\n사장님도 알바생도 새해 첫 급여는 새 기준으로 계산해야 해요. 주휴수당·월급 계산기에 2027년 기준이 이미 반영돼 있어요.",
+    "threads_topic": "최저임금",
+    "instagram_caption": "1월 1일부터 최저시급 10,700원 💰\n\n✔ 2027년 기준 반영\n✔ 주휴수당 포함 월급\n✔ 3.3%·4대보험 실수령액\n\n👉 프로필 링크에서 무료로 써보세요\n\n#최저임금 #2027최저임금 #주휴수당 #알바 #사장님",
+    "link": "https://ilsangtool.github.io/tools/weekly-pay/",
+    "images": [
+      "2026-12-28-weekly-pay-special.jpg"
+    ],
+    "card": {
+      "design": "X",
+      "layout": "L1",
+      "invert": false,
+      "serif": false,
+      "colors": {
+        "bg": "#ffd23f",
+        "ink": "#0f3d33",
+        "acc": "#0f3d33"
+      },
+      "fig": "10,700원",
+      "figl": "2027년 1월 1일부터",
+      "headline": "1월 1일부터 최저시급 10,700원",
+      "sub": "새해 첫 급여부터 새 기준으로 계산하세요",
+      "points": [
+        "2027년 10,700원",
+        "주휴수당 포함 월급",
+        "실수령액"
+      ],
+      "app": "알바 주휴수당·월급 계산기",
+      "cat": "생활 계산"
+    }
   }
 ]
