@@ -1268,14 +1268,15 @@
     },
     "result": {
       "threads": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-28T05:59:33.339Z"
+        "status": "unknown",
+        "attempts": 1,
+        "last_error": "[400] The requested resource does not exist",
+        "note": "게시됐을 수 있어 재시도하지 않음. 계정에서 직접 확인"
       },
       "instagram": {
-        "status": "publishing",
-        "attempts": 0,
-        "started_at": "2026-12-28T05:59:33.339Z"
+        "status": "published",
+        "id": "18136142437865563",
+        "published_at": "2026-12-28T05:59:47.078Z"
       }
     }
   }
